@@ -1,0 +1,412 @@
+{
+  "products": 44,
+  "forms": 122,
+  "photographs": 21,
+  "illustrationsRemaining": 101,
+  "remaining": [
+    {
+      "product": "Basil",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Basil",
+      "form": "Cut"
+    },
+    {
+      "product": "Basil",
+      "form": "Powder"
+    },
+    {
+      "product": "Celery",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Celery",
+      "form": "Cut"
+    },
+    {
+      "product": "Celery",
+      "form": "Powder"
+    },
+    {
+      "product": "Dill",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Dill",
+      "form": "Cut"
+    },
+    {
+      "product": "Dill",
+      "form": "Powder"
+    },
+    {
+      "product": "Lemongrass",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Lemongrass",
+      "form": "Cut"
+    },
+    {
+      "product": "Lemongrass",
+      "form": "Powder"
+    },
+    {
+      "product": "Marjoram",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Marjoram",
+      "form": "Cut"
+    },
+    {
+      "product": "Marjoram",
+      "form": "Powder"
+    },
+    {
+      "product": "Molokhia",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Molokhia",
+      "form": "Cut"
+    },
+    {
+      "product": "Molokhia",
+      "form": "Powder"
+    },
+    {
+      "product": "Parsley",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Parsley",
+      "form": "Cut"
+    },
+    {
+      "product": "Parsley",
+      "form": "Powder"
+    },
+    {
+      "product": "Peppermint",
+      "form": "Cut"
+    },
+    {
+      "product": "Peppermint",
+      "form": "Powder"
+    },
+    {
+      "product": "Rosemary",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Rosemary",
+      "form": "Cut"
+    },
+    {
+      "product": "Rosemary",
+      "form": "Powder"
+    },
+    {
+      "product": "Sage",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Sage",
+      "form": "Cut"
+    },
+    {
+      "product": "Sage",
+      "form": "Powder"
+    },
+    {
+      "product": "Spearmint",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Spearmint",
+      "form": "Cut"
+    },
+    {
+      "product": "Spearmint",
+      "form": "Powder"
+    },
+    {
+      "product": "Thyme",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Thyme",
+      "form": "Cut"
+    },
+    {
+      "product": "Thyme",
+      "form": "Powder"
+    },
+    {
+      "product": "Moringa",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Moringa",
+      "form": "Cut"
+    },
+    {
+      "product": "Moringa",
+      "form": "Powder"
+    },
+    {
+      "product": "Chamomile",
+      "form": "Whole flowers"
+    },
+    {
+      "product": "Chamomile",
+      "form": "Tea-bag cut"
+    },
+    {
+      "product": "Chamomile",
+      "form": "Powder"
+    },
+    {
+      "product": "Calendula",
+      "form": "Cut / tea-bag cut"
+    },
+    {
+      "product": "Calendula",
+      "form": "Powder"
+    },
+    {
+      "product": "Hibiscus",
+      "form": "Crushed"
+    },
+    {
+      "product": "Hibiscus",
+      "form": "Tea-bag cut"
+    },
+    {
+      "product": "Hibiscus",
+      "form": "Powder"
+    },
+    {
+      "product": "Black seeds (Nigella)",
+      "form": "Ground"
+    },
+    {
+      "product": "Caraway",
+      "form": "Ground"
+    },
+    {
+      "product": "Coriander",
+      "form": "Whole seeds"
+    },
+    {
+      "product": "Coriander",
+      "form": "Ground"
+    },
+    {
+      "product": "Fennel",
+      "form": "Whole seeds"
+    },
+    {
+      "product": "Fennel",
+      "form": "Ground"
+    },
+    {
+      "product": "Fenugreek",
+      "form": "Ground"
+    },
+    {
+      "product": "Sesame",
+      "form": "Ground"
+    },
+    {
+      "product": "Anise",
+      "form": "Ground"
+    },
+    {
+      "product": "Dried beetroot",
+      "form": "Whole / pieces"
+    },
+    {
+      "product": "Dried beetroot",
+      "form": "Flakes / granules"
+    },
+    {
+      "product": "Dried beetroot",
+      "form": "Powder"
+    },
+    {
+      "product": "Dried garlic",
+      "form": "Whole / pieces"
+    },
+    {
+      "product": "Dried garlic",
+      "form": "Flakes / granules"
+    },
+    {
+      "product": "Dried onion",
+      "form": "Whole / pieces"
+    },
+    {
+      "product": "Dried onion",
+      "form": "Flakes / granules"
+    },
+    {
+      "product": "Dried lemon",
+      "form": "Dried yellow lemon"
+    },
+    {
+      "product": "Dried lemon",
+      "form": "Dried black lemon"
+    },
+    {
+      "product": "Dried lemon",
+      "form": "Mechanically dried"
+    },
+    {
+      "product": "Liquorice",
+      "form": "Cut"
+    },
+    {
+      "product": "Liquorice",
+      "form": "Powder"
+    },
+    {
+      "product": "Frankincense",
+      "form": "Cut"
+    },
+    {
+      "product": "Frankincense",
+      "form": "Powder"
+    },
+    {
+      "product": "Oregano",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Oregano",
+      "form": "Cut"
+    },
+    {
+      "product": "Oregano",
+      "form": "Powder"
+    },
+    {
+      "product": "Echinacea",
+      "form": "Whole flowers"
+    },
+    {
+      "product": "Echinacea",
+      "form": "Cut / tea-bag cut"
+    },
+    {
+      "product": "Echinacea",
+      "form": "Powder"
+    },
+    {
+      "product": "Stevia",
+      "form": "Cut"
+    },
+    {
+      "product": "Stevia",
+      "form": "Powder"
+    },
+    {
+      "product": "Coriander leaves",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Coriander leaves",
+      "form": "Cut"
+    },
+    {
+      "product": "Coriander leaves",
+      "form": "Powder"
+    },
+    {
+      "product": "Fennel leaves",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Fennel leaves",
+      "form": "Powder"
+    },
+    {
+      "product": "Fenugreek leaves",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Fenugreek leaves",
+      "form": "Cut"
+    },
+    {
+      "product": "Fenugreek leaves",
+      "form": "Powder"
+    },
+    {
+      "product": "Lemon balm",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Lemon balm",
+      "form": "Cut"
+    },
+    {
+      "product": "Lemon balm",
+      "form": "Powder"
+    },
+    {
+      "product": "Bay leaves",
+      "form": "Cut"
+    },
+    {
+      "product": "Bay leaves",
+      "form": "Powder"
+    },
+    {
+      "product": "Savory",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Savory",
+      "form": "Cut"
+    },
+    {
+      "product": "Savory",
+      "form": "Powder"
+    },
+    {
+      "product": "Tarragon",
+      "form": "Whole leaves"
+    },
+    {
+      "product": "Tarragon",
+      "form": "Cut"
+    },
+    {
+      "product": "Tarragon",
+      "form": "Powder"
+    },
+    {
+      "product": "Cumin",
+      "form": "Ground"
+    },
+    {
+      "product": "Ginger",
+      "form": "Cut"
+    },
+    {
+      "product": "Sunflower seeds",
+      "form": "Ground"
+    },
+    {
+      "product": "Pumpkin seeds",
+      "form": "Ground"
+    },
+    {
+      "product": "Watermelon seeds",
+      "form": "Ground"
+    }
+  ]
+}
