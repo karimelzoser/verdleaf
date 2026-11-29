@@ -62,3 +62,11 @@ Artisan::command('verdleaf:release-check',function(){
  if(in_array(false,$checks,true)){$this->error('Release prerequisites incomplete.');return 1;}
  $this->info('Configuration prerequisites passed. Complete the manual launch acceptance checklist.');return 0;
 })->purpose('Read-only production configuration and minimum data preflight; never exposes secrets');
+
+Artisan::command('verdleaf:import-catalogue-media {directory} {--apply}',function(){
+ try{$result=app(\App\Services\CatalogueMediaImport::class)->run($this->argument('directory'),(bool)$this->option('apply'));}
+ catch(\Throwable $e){$this->error($e->getMessage());return 1;}
+ $this->table(['Metric','Count'],array_map(fn($k,$v)=>[$k,$v],array_keys($result),array_values($result)));
+ $this->info($this->option('apply')?'Draft attachments updated; no products or forms published.':'Dry run only; use --apply after review.');
+ return $result['missing_records']?1:0;
+})->purpose('Validate and attach a checksum-verified catalogue media bundle to draft records only');
