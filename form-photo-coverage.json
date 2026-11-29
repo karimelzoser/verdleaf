@@ -2,9 +2,9 @@
   "products": 44,
   "forms": 122,
   "formPhotographs": 38,
-  "formReferencePhotographs": 2,
-  "ingredientPhotoFallbacks": 82,
-  "illustrationsPublished": 0,
+  "formReferencePhotographs": 4,
+  "ingredientPhotoFallbacks": 80,
+  "newSources": 5,
   "missingExactFormPhotographs": [
     {
       "product": "Basil",
@@ -37,10 +37,6 @@
     {
       "product": "Dill",
       "form": "Powder"
-    },
-    {
-      "product": "Lemongrass",
-      "form": "Whole leaves"
     },
     {
       "product": "Lemongrass",
@@ -92,7 +88,7 @@
     },
     {
       "product": "Rosemary",
-      "form": "Cut"
+      "form": "Whole leaves"
     },
     {
       "product": "Rosemary",
@@ -129,6 +125,10 @@
     {
       "product": "Moringa",
       "form": "Cut"
+    },
+    {
+      "product": "Chamomile",
+      "form": "Whole flowers"
     },
     {
       "product": "Chamomile",
@@ -204,7 +204,7 @@
     },
     {
       "product": "Dried garlic",
-      "form": "Flakes / granules"
+      "form": "Powder"
     },
     {
       "product": "Dried onion",
