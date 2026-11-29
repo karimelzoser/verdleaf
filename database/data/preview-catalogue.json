@@ -1,0 +1,1084 @@
+{
+  "note": "44 public catalogue reference profiles; all forms, identities and descriptions subject to commercial approval.",
+  "products": [
+    {
+      "slug": "basil",
+      "name": "Basil",
+      "name_ar": "ريحان",
+      "botanical_name": "Ocimum basilicum",
+      "description": "Aromatic leaves used in seasoning blends, sauces and savory formulations.",
+      "description_ar": "أوراق عطرية تُستخدم في خلطات التوابل والصلصات.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "sweet basil",
+        "Ocimum basilicum",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-001"
+    },
+    {
+      "slug": "celery",
+      "name": "Celery",
+      "name_ar": "كرفس",
+      "botanical_name": "Apium graveolens",
+      "description": "An aromatic ingredient for savory formulations; confirm the plant part and preparation required.",
+      "description_ar": "مكوّن عطري للأغذية؛ يُحدد الجزء النباتي وطريقة التجهيز حسب الطلب.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Apium graveolens",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-002"
+    },
+    {
+      "slug": "dill",
+      "name": "Dill",
+      "name_ar": "شبت",
+      "botanical_name": "Anethum graveolens",
+      "description": "A delicate aromatic herb for seasoning and pickled food formulations.",
+      "description_ar": "عشب عطري لخلطات التوابل والمخللات.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Anethum graveolens",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-003"
+    },
+    {
+      "slug": "lemongrass",
+      "name": "Lemongrass",
+      "name_ar": "حشيشة الليمون",
+      "botanical_name": "Cymbopogon spp.",
+      "description": "A citrus-scented botanical for herbal infusions and flavor blends.",
+      "description_ar": "نبات عطري بنكهة الليمون لمشروبات الأعشاب وخلطات النكهات.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Tea & infusions",
+        "Beverages"
+      ],
+      "aliases": [
+        "lemon grass",
+        "Cymbopogon spp.",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-004"
+    },
+    {
+      "slug": "marjoram",
+      "name": "Marjoram",
+      "name_ar": "بردقوش",
+      "botanical_name": "Origanum majorana",
+      "description": "An aromatic leaf ingredient for savory blends and herbal infusions.",
+      "description_ar": "أوراق عطرية لخلطات التوابل ومشروبات الأعشاب.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing",
+        "Tea & infusions"
+      ],
+      "aliases": [
+        "Origanum majorana",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-005"
+    },
+    {
+      "slug": "molokhia",
+      "name": "Molokhia",
+      "name_ar": "ملوخية",
+      "botanical_name": "Corchorus olitorius",
+      "description": "A leafy ingredient associated with Egyptian culinary traditions.",
+      "description_ar": "أوراق نباتية معروفة في المطبخ المصري.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "molokheya",
+        "jute leaves",
+        "Corchorus olitorius",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-006"
+    },
+    {
+      "slug": "parsley",
+      "name": "Parsley",
+      "name_ar": "بقدونس",
+      "botanical_name": "Petroselinum crispum",
+      "description": "A leafy seasoning ingredient for food manufacturing and savory blends.",
+      "description_ar": "أوراق عطرية لخلطات التوابل وتصنيع الأغذية.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Petroselinum crispum",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-007"
+    },
+    {
+      "slug": "peppermint",
+      "name": "Peppermint",
+      "name_ar": "نعناع فلفلي",
+      "botanical_name": "Mentha × piperita",
+      "description": "A mint ingredient with a cooling aromatic profile for infusion and flavor applications.",
+      "description_ar": "نوع من النعناع ذو نكهة عطرية منعشة للمشروبات وخلطات النكهات.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Tea & infusions",
+        "Beverages"
+      ],
+      "aliases": [
+        "pepper-mint",
+        "Mentha × piperita",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-008"
+    },
+    {
+      "slug": "rosemary",
+      "name": "Rosemary",
+      "name_ar": "إكليل الجبل",
+      "botanical_name": "Salvia rosmarinus",
+      "description": "An aromatic botanical for seasoning and other ingredient applications.",
+      "description_ar": "نبات عطري لخلطات التوابل وتطبيقات المكونات النباتية.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "rosemary herb",
+        "روزماري",
+        "Salvia rosmarinus",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-009"
+    },
+    {
+      "slug": "sage",
+      "name": "Sage",
+      "name_ar": "مريمية",
+      "botanical_name": "Salvia officinalis",
+      "description": "A distinctive aromatic leaf for savory blends and infusions.",
+      "description_ar": "أوراق عطرية مميزة لخلطات التوابل ومشروبات الأعشاب.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing",
+        "Tea & infusions"
+      ],
+      "aliases": [
+        "مرمية",
+        "Salvia officinalis",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-010"
+    },
+    {
+      "slug": "spearmint",
+      "name": "Spearmint",
+      "name_ar": "نعناع بلدي",
+      "botanical_name": "Mentha spicata",
+      "description": "A mint ingredient for infusions and flavor applications; confirm species and grade.",
+      "description_ar": "نعناع للمشروبات وخلطات النكهات؛ يتم تأكيد النوع والدرجة حسب الطلب.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Tea & infusions",
+        "Beverages"
+      ],
+      "aliases": [
+        "spear mint",
+        "Mentha spicata",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-011"
+    },
+    {
+      "slug": "thyme",
+      "name": "Thyme",
+      "name_ar": "زعتر",
+      "botanical_name": "Thymus spp.",
+      "description": "An aromatic seasoning ingredient; botanical species and plant part need confirmation.",
+      "description_ar": "مكوّن عطري للتوابل؛ يُؤكد النوع النباتي والجزء المستخدم قبل التوريد.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Thymus spp.",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-012"
+    },
+    {
+      "slug": "moringa",
+      "name": "Moringa",
+      "name_ar": "مورينجا",
+      "botanical_name": "Moringa oleifera",
+      "description": "A botanical ingredient; confirm plant part, form and intended use.",
+      "description_ar": "مكوّن نباتي؛ يتم تأكيد الجزء المستخدم والشكل والغرض من التوريد.",
+      "category": "Herbs & leaves",
+      "applications": [],
+      "aliases": [
+        "moringa oleifera",
+        "مورينغا",
+        "Moringa oleifera",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-013"
+    },
+    {
+      "slug": "chamomile",
+      "name": "Chamomile",
+      "name_ar": "بابونج",
+      "botanical_name": "Matricaria chamomilla",
+      "description": "A botanical flower ingredient for infusion blends. Buyers should specify the desired form and cut size.",
+      "description_ar": "زهور نباتية لمشروبات الأعشاب. يُحدد المشتري الشكل والحجم المطلوبين.",
+      "category": "Flowers & botanicals",
+      "applications": [
+        "Tea & infusions"
+      ],
+      "aliases": [
+        "camomile",
+        "كوموميل",
+        "Matricaria chamomilla",
+        "Flower heads"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole flowers",
+        "TBC",
+        "Powder"
+      ],
+      "reference_part": "Flower heads",
+      "reference_code": "VL-014"
+    },
+    {
+      "slug": "calendula",
+      "name": "Calendula",
+      "name_ar": "أقحوان طبي",
+      "botanical_name": "Calendula officinalis",
+      "description": "A botanical flower ingredient for selected infusion and ingredient applications.",
+      "description_ar": "زهور نباتية لتطبيقات مختارة في مشروبات الأعشاب والمكونات النباتية.",
+      "category": "Flowers & botanicals",
+      "applications": [
+        "Tea & infusions"
+      ],
+      "aliases": [
+        "calendula flower",
+        "كالنديولا",
+        "Calendula officinalis",
+        "Flower heads"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole flowers",
+        "Cut / TBC",
+        "Powder"
+      ],
+      "reference_part": "Flower heads",
+      "reference_code": "VL-015"
+    },
+    {
+      "slug": "hibiscus",
+      "name": "Hibiscus",
+      "name_ar": "كركديه",
+      "botanical_name": "Hibiscus sabdariffa",
+      "description": "A tart botanical ingredient for herbal infusions and beverage formulations.",
+      "description_ar": "مكوّن نباتي ذو نكهة حمضية لمشروبات الأعشاب وتصنيع المشروبات.",
+      "category": "Flowers & botanicals",
+      "applications": [
+        "Tea & infusions",
+        "Beverages"
+      ],
+      "aliases": [
+        "roselle",
+        "Hibiscus sabdariffa",
+        "Calyces"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole calyces",
+        "Crushed",
+        "TBC",
+        "Powder"
+      ],
+      "reference_part": "Calyces",
+      "reference_code": "VL-016"
+    },
+    {
+      "slug": "black-seeds-nigella",
+      "name": "Black seeds (Nigella)",
+      "name_ar": "حبة البركة",
+      "botanical_name": "Nigella sativa",
+      "description": "A seed ingredient used in seasoning and bakery formulations; confirm grade and cleaning requirements.",
+      "description_ar": "بذور تُستخدم في التوابل والمخبوزات؛ يتم تأكيد درجة المنتج ومتطلبات التنظيف.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "black seed",
+        "nigella",
+        "black cumin",
+        "Nigella sativa",
+        "Seeds"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Seeds",
+      "reference_code": "VL-017"
+    },
+    {
+      "slug": "caraway",
+      "name": "Caraway",
+      "name_ar": "كراوية",
+      "botanical_name": "Carum carvi",
+      "description": "An aromatic seed ingredient for seasoning, baking and infusion blends.",
+      "description_ar": "بذور عطرية للتوابل والمخبوزات ومشروبات الأعشاب.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing",
+        "Tea & infusions"
+      ],
+      "aliases": [
+        "Carum carvi",
+        "Fruits"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Fruits",
+      "reference_code": "VL-018"
+    },
+    {
+      "slug": "coriander",
+      "name": "Coriander",
+      "name_ar": "كزبرة",
+      "botanical_name": "Coriandrum sativum",
+      "description": "A versatile ingredient for savory formulations; confirm seeds or leaves when requesting specifications.",
+      "description_ar": "مكوّن للتوابل والأغذية؛ يُحدد المشتري البذور أو الأوراق عند طلب المواصفات.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "cilantro",
+        "Coriandrum sativum",
+        "Fruits"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Fruits",
+      "reference_code": "VL-019"
+    },
+    {
+      "slug": "fennel",
+      "name": "Fennel",
+      "name_ar": "شمر",
+      "botanical_name": "Foeniculum vulgare",
+      "description": "An anise-like aromatic ingredient for flavor blends; confirm the plant part and form.",
+      "description_ar": "مكوّن عطري بنكهة قريبة من اليانسون؛ يتم تحديد الجزء والشكل المطلوبين.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing",
+        "Tea & infusions"
+      ],
+      "aliases": [
+        "Foeniculum vulgare",
+        "Fruits"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Fruits",
+      "reference_code": "VL-020"
+    },
+    {
+      "slug": "fenugreek",
+      "name": "Fenugreek",
+      "name_ar": "حلبة",
+      "botanical_name": "Trigonella foenum-graecum",
+      "description": "An ingredient associated with seed-based seasoning blends; confirm commercial form.",
+      "description_ar": "مكوّن معروف في خلطات التوابل؛ يتم تأكيد الشكل التجاري المتاح.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Trigonella foenum-graecum",
+        "Seeds"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Seeds",
+      "reference_code": "VL-021"
+    },
+    {
+      "slug": "sesame",
+      "name": "Sesame",
+      "name_ar": "سمسم",
+      "botanical_name": "Sesamum indicum",
+      "description": "A seed ingredient for bakery and food formulations; confirm processing and grade.",
+      "description_ar": "بذور للمخبوزات وتصنيع الأغذية؛ يتم تأكيد طريقة التجهيز والدرجة.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Sesamum indicum",
+        "Seeds"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Seeds",
+      "reference_code": "VL-022"
+    },
+    {
+      "slug": "anise",
+      "name": "Anise",
+      "name_ar": "يانسون",
+      "botanical_name": "Pimpinella anisum",
+      "description": "An aromatic ingredient for infusions and bakery flavor blends.",
+      "description_ar": "مكوّن عطري لمشروبات الأعشاب وخلطات نكهات المخبوزات.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing",
+        "Tea & infusions"
+      ],
+      "aliases": [
+        "aniseed",
+        "Pimpinella anisum",
+        "Fruits"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Fruits",
+      "reference_code": "VL-023"
+    },
+    {
+      "slug": "dried-beetroot",
+      "name": "Dried beetroot",
+      "name_ar": "بنجر مجفف",
+      "botanical_name": "Beta vulgaris",
+      "description": "A dehydrated vegetable ingredient. Specify the preferred form and particle size.",
+      "description_ar": "مكوّن خضري مجفف؛ يُحدد الشكل والحجم المطلوبان.",
+      "category": "Dehydrated produce",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "dried beets",
+        "شمندر مجفف",
+        "Beta vulgaris",
+        "Root"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / pieces",
+        "Flakes / granules",
+        "Powder"
+      ],
+      "reference_part": "Root",
+      "reference_code": "VL-024"
+    },
+    {
+      "slug": "dried-garlic",
+      "name": "Dried garlic",
+      "name_ar": "ثوم مجفف",
+      "botanical_name": "Allium sativum",
+      "description": "A dehydrated seasoning ingredient for savory foods; ask about preparation and cut size.",
+      "description_ar": "مكوّن مجفف للتوابل والأغذية؛ استفسر عن طريقة التجهيز والحجم.",
+      "category": "Dehydrated produce",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Allium sativum",
+        "Bulb"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / pieces",
+        "Flakes / granules",
+        "Powder"
+      ],
+      "reference_part": "Bulb",
+      "reference_code": "VL-025"
+    },
+    {
+      "slug": "dried-onion",
+      "name": "Dried onion",
+      "name_ar": "بصل مجفف",
+      "botanical_name": "Allium cepa",
+      "description": "A dehydrated vegetable ingredient for seasoning and prepared food formulations.",
+      "description_ar": "مكوّن خضري مجفف للتوابل وتصنيع الأغذية.",
+      "category": "Dehydrated produce",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Allium cepa",
+        "Bulb"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / pieces",
+        "Flakes / granules",
+        "Powder"
+      ],
+      "reference_part": "Bulb",
+      "reference_code": "VL-026"
+    },
+    {
+      "slug": "dried-lemon",
+      "name": "Dried lemon",
+      "name_ar": "ليمون مجفف",
+      "botanical_name": "Citrus spp.",
+      "description": "A dried citrus ingredient for flavor blends. Confirm drying method and required form.",
+      "description_ar": "مكوّن حمضي مجفف لخلطات النكهات؛ يتم تأكيد طريقة التجفيف والشكل المطلوب.",
+      "category": "Dehydrated produce",
+      "applications": [
+        "Food manufacturing",
+        "Tea & infusions"
+      ],
+      "aliases": [
+        "mechanically dried lemon",
+        "dried lemon mechanical",
+        "Citrus spp.",
+        "Fruit"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Dried yellow lemon",
+        "Dried black lemon",
+        "Mechanically dried"
+      ],
+      "reference_part": "Fruit",
+      "reference_code": "VL-027"
+    },
+    {
+      "slug": "liquorice",
+      "name": "Liquorice",
+      "name_ar": "عرق سوس",
+      "botanical_name": "Glycyrrhiza spp.",
+      "description": "A botanical root ingredient for flavor and infusion applications; confirm identity and requirements.",
+      "description_ar": "جذر نباتي لخلطات النكهات والمشروبات؛ يتم تأكيد الهوية والمتطلبات.",
+      "category": "Roots & resins",
+      "applications": [
+        "Tea & infusions",
+        "Beverages"
+      ],
+      "aliases": [
+        "licorice",
+        "عرقسوس",
+        "Glycyrrhiza spp.",
+        "Root"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / pieces",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Root",
+      "reference_code": "VL-028"
+    },
+    {
+      "slug": "frankincense",
+      "name": "Frankincense",
+      "name_ar": "لبان ذكر",
+      "botanical_name": "Boswellia spp.",
+      "description": "A natural resin ingredient; source species, grade and intended application require confirmation.",
+      "description_ar": "راتنج طبيعي؛ يتطلب التوريد تأكيد النوع النباتي والدرجة والغرض من الاستخدام.",
+      "category": "Roots & resins",
+      "applications": [],
+      "aliases": [
+        "olibanum",
+        "لبان",
+        "Boswellia spp.",
+        "Resin"
+      ],
+      "source_url": "https://verdleaf.com/products/",
+      "forms": [
+        "Whole / pieces",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Resin",
+      "reference_code": "VL-029"
+    },
+    {
+      "slug": "oregano",
+      "name": "Oregano",
+      "name_ar": "أوريجانو",
+      "botanical_name": "Origanum spp.",
+      "description": "Aromatic leaves for Mediterranean-style food and seasoning formulations.",
+      "description_ar": "أوراق عطرية لخلطات التوابل والأغذية.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Origanum spp.",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-030"
+    },
+    {
+      "slug": "echinacea",
+      "name": "Echinacea",
+      "name_ar": "إشنسا",
+      "botanical_name": "Echinacea spp.",
+      "description": "A botanical ingredient. Confirm species, plant part and intended use with the export team.",
+      "description_ar": "مكوّن نباتي؛ يُرجى تأكيد النوع والجزء النباتي والاستخدام.",
+      "category": "Flowers & botanicals",
+      "applications": [],
+      "aliases": [
+        "Echinacea spp.",
+        "Species and part to confirm"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole flowers",
+        "Cut / TBC",
+        "Powder"
+      ],
+      "reference_part": "Species and part to confirm",
+      "reference_code": "VL-031"
+    },
+    {
+      "slug": "stevia",
+      "name": "Stevia",
+      "name_ar": "ستيفيا",
+      "botanical_name": "Stevia rebaudiana",
+      "description": "Botanical leaves associated with sweetening applications. Confirm grade and intended use.",
+      "description_ar": "أوراق نباتية مرتبطة باستخدامات التحلية؛ تُؤكد الدرجة والاستخدام.",
+      "category": "Herbs & leaves",
+      "applications": [],
+      "aliases": [
+        "Stevia rebaudiana",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-032"
+    },
+    {
+      "slug": "coriander-leaves",
+      "name": "Coriander leaves",
+      "name_ar": "أوراق الكزبرة",
+      "botanical_name": "Coriandrum sativum",
+      "description": "A leafy aromatic ingredient for savory food formulations.",
+      "description_ar": "أوراق عطرية للأغذية وخلطات التوابل.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Coriandrum sativum",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-033"
+    },
+    {
+      "slug": "fennel-leaves",
+      "name": "Fennel leaves",
+      "name_ar": "أوراق الشمر",
+      "botanical_name": "Foeniculum vulgare",
+      "description": "A distinct plant part for aromatic culinary formulations.",
+      "description_ar": "أوراق عطرية للاستخدامات الغذائية.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Foeniculum vulgare",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-034"
+    },
+    {
+      "slug": "fenugreek-leaves",
+      "name": "Fenugreek leaves",
+      "name_ar": "أوراق الحلبة",
+      "botanical_name": "Trigonella foenum-graecum",
+      "description": "A leafy ingredient for savory seasoning blends.",
+      "description_ar": "أوراق نباتية لخلطات التوابل.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Trigonella foenum-graecum",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-035"
+    },
+    {
+      "slug": "lemon-balm",
+      "name": "Lemon balm",
+      "name_ar": "مليسة",
+      "botanical_name": "Melissa officinalis",
+      "description": "A lemon-scented botanical for infusion blends.",
+      "description_ar": "نبات عطري برائحة الليمون للمشروبات العشبية.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Tea & infusions"
+      ],
+      "aliases": [
+        "Melissa officinalis",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-036"
+    },
+    {
+      "slug": "bay-leaves",
+      "name": "Bay leaves",
+      "name_ar": "ورق لورا",
+      "botanical_name": "Laurus nobilis",
+      "description": "Aromatic leaves for savory foods and spice blends.",
+      "description_ar": "أوراق عطرية للأغذية وخلطات التوابل.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Laurus nobilis",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-037"
+    },
+    {
+      "slug": "savory",
+      "name": "Savory",
+      "name_ar": "ندغ",
+      "botanical_name": "Satureja spp.",
+      "description": "An aromatic seasoning herb; confirm the specific species and grade.",
+      "description_ar": "عشب عطري للتوابل؛ يُحدد النوع والدرجة عند الطلب.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Satureja spp.",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-038"
+    },
+    {
+      "slug": "tarragon",
+      "name": "Tarragon",
+      "name_ar": "طرخون",
+      "botanical_name": "Artemisia dracunculus",
+      "description": "An aromatic ingredient for sauces and seasoning formulations.",
+      "description_ar": "مكوّن عطري للصلصات والتوابل.",
+      "category": "Herbs & leaves",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Artemisia dracunculus",
+        "Leaves"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / leaf",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Leaves",
+      "reference_code": "VL-039"
+    },
+    {
+      "slug": "cumin",
+      "name": "Cumin",
+      "name_ar": "كمون",
+      "botanical_name": "Cuminum cyminum",
+      "description": "A warm aromatic spice for food manufacturing and blended seasonings.",
+      "description_ar": "توابل عطرية لتصنيع الأغذية وخلطات التوابل.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Cuminum cyminum",
+        "Fruits"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Fruits",
+      "reference_code": "VL-040"
+    },
+    {
+      "slug": "ginger",
+      "name": "Ginger",
+      "name_ar": "زنجبيل",
+      "botanical_name": "Zingiber officinale",
+      "description": "An aromatic rhizome for food and beverage formulations.",
+      "description_ar": "جذمور عطري لتصنيع الأغذية والمشروبات.",
+      "category": "Roots & resins",
+      "applications": [
+        "Food manufacturing",
+        "Beverages"
+      ],
+      "aliases": [
+        "Zingiber officinale",
+        "Rhizome"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole / pieces",
+        "Cut",
+        "Powder"
+      ],
+      "reference_part": "Rhizome",
+      "reference_code": "VL-041"
+    },
+    {
+      "slug": "sunflower",
+      "name": "Sunflower seeds",
+      "name_ar": "بذور عباد الشمس",
+      "botanical_name": "Helianthus annuus",
+      "description": "A seed ingredient for bakery and food applications. Specify cleaning and processing requirements.",
+      "description_ar": "بذور للمخبوزات والأغذية؛ تُحدد متطلبات التنظيف والتجهيز.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Helianthus annuus",
+        "Seeds"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Seeds",
+      "reference_code": "VL-042"
+    },
+    {
+      "slug": "pumpkin-seeds",
+      "name": "Pumpkin seeds",
+      "name_ar": "بذور اليقطين",
+      "botanical_name": "Cucurbita spp.",
+      "description": "Seeds for food manufacturing; confirm form and grade.",
+      "description_ar": "بذور لتصنيع الأغذية؛ يُؤكد الشكل والدرجة.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Cucurbita spp.",
+        "Seeds"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Seeds",
+      "reference_code": "VL-043"
+    },
+    {
+      "slug": "watermelon-seeds",
+      "name": "Watermelon seeds",
+      "name_ar": "بذور البطيخ",
+      "botanical_name": "Citrullus lanatus",
+      "description": "Seeds listed in Verdleaf's catalogue; confirm processing and commercial requirements.",
+      "description_ar": "بذور مدرجة في كتالوج فيردليف؛ تُؤكد متطلبات التجهيز والتوريد.",
+      "category": "Seeds & spices",
+      "applications": [
+        "Food manufacturing"
+      ],
+      "aliases": [
+        "Citrullus lanatus",
+        "Seeds"
+      ],
+      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "forms": [
+        "Whole seeds",
+        "Ground"
+      ],
+      "reference_part": "Seeds",
+      "reference_code": "VL-044"
+    }
+  ]
+}
