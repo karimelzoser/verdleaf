@@ -1,0 +1,38 @@
+name: V32 actual calendula photo gallery
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v32-calendula.py','.github/workflows/v32-calendula.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - run: pip install requests pillow beautifulsoup4 pymupdf
+      - run: python scripts/v32-calendula.py
+      - run: node --check preview/site.js && node --check preview/catalogue.js
+      - run: npm install --no-save playwright
+      - run: npx playwright install chromium --with-deps
+      - run: |
+          python -m http.server 8765 --directory preview &
+          node scripts/v32-calendula-test.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: calendula-gallery
+          path: calendula-*.png
+      - name: Publish
+        working-directory: preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || git commit -m "V32 calendula genuine photos and clear form gallery"
+          git push origin HEAD:gh-pages
