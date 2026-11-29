@@ -11,10 +11,10 @@ let scrollPending=false;window.addEventListener('scroll',()=>{if(!scrollPending)
 const photos=[media.photos?.hero,...(media.photos?.slides||[]),media.photos?.editorial].filter(p=>p?.path).filter((p,i,a)=>a.findIndex(x=>x.path===p.path)===i);
 let slide=0,activeLayer=0;
 const layers=[$('heroImage'),$('heroNext')];const delivery=p=>matchMedia('(max-width: 820px)').matches&&p.mobilePath?p.mobilePath:p.path;
-function showSlide(i){if(photos.length<2)return;slide=(i+photos.length)%photos.length;const next=1-activeLayer;layers[next].style.backgroundImage='url('+JSON.stringify(delivery(photos[slide]))+')';layers[next].style.opacity='1';layers[activeLayer].style.opacity='0';activeLayer=next;$('heroIndex').textContent=String(slide+1).padStart(2,'0')+' / '+String(photos.length).padStart(2,'0')}
+function showSlide(i){if(photos.length<2)return;slide=(i+photos.length)%photos.length;const next=1-activeLayer;const layer=layers[next],pic=layer.querySelector('picture'),img=layer.querySelector('img');if(pic){const source=pic.querySelector('source');source.srcset=photos[slide].mobilePath||photos[slide].path}img.src=photos[slide].path;layers[next].style.opacity='1';layers[activeLayer].style.opacity='0';activeLayer=next;$('heroIndex').textContent=String(slide+1).padStart(2,'0')+' / '+String(photos.length).padStart(2,'0')}
 function schedule(){}
 function pauseLabel(){const ar=root.lang==='ar';$('heroPrev').textContent=ar?'›':'‹';$('heroNextBtn').textContent=ar?'‹':'›';$('heroPrev').setAttribute('aria-label',ar?'الصورة السابقة':'Previous photograph');$('heroNextBtn').setAttribute('aria-label',ar?'الصورة التالية':'Next photograph');$('heroIndex').dir='ltr'}
-if(photos.length){layers[0].style.backgroundImage='url('+JSON.stringify(delivery(photos[0]))+')';$('heroIndex').textContent='01 / '+String(photos.length).padStart(2,'0')}
+if(photos.length){if(!layers[0].querySelector('img')?.getAttribute('src'))layers[0].querySelector('img').src=delivery(photos[0]);$('heroIndex').textContent='01 / '+String(photos.length).padStart(2,'0')}
 $('heroControls').hidden=photos.length<2;
 for(const id of ['heroPrev','heroNextBtn'])$(id).disabled=photos.length<2;
 $('heroPrev').onclick=()=>{showSlide(slide-1);schedule()};$('heroNextBtn').onclick=()=>{showSlide(slide+1);schedule()};pauseLabel();
