@@ -1,0 +1,28 @@
+name: V14 Lighthouse lab baseline
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v14-performance.mjs','.github/workflows/v14-performance.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lab:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.56.1 lighthouse@12
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/v14-performance.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v14-lighthouse-lab-reports
+          path: performance-evidence/
