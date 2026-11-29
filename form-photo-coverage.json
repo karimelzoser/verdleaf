@@ -1,10 +1,10 @@
 {
   "products": 44,
   "forms": 122,
-  "formPhotographs": 38,
-  "formReferencePhotographs": 4,
-  "ingredientPhotoFallbacks": 80,
-  "newSources": 5,
+  "formPhotographs": 39,
+  "formReferencePhotographs": 5,
+  "ingredientPhotoFallbacks": 78,
+  "newSources": 2,
   "missingExactFormPhotographs": [
     {
       "product": "Basil",
@@ -176,10 +176,6 @@
     },
     {
       "product": "Fenugreek",
-      "form": "Ground"
-    },
-    {
-      "product": "Sesame",
       "form": "Ground"
     },
     {
