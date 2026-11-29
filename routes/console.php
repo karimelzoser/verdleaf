@@ -32,3 +32,29 @@ Artisan::command('verdleaf:revoke {email} {--disable}',function(){
  $u->forceFill(['session_version'=>$u->session_version+1,'disabled_at'=>$this->option('disable')?now():$u->disabled_at])->save();
  \App\Services\StaffSecurity::event($u->id,$this->option('disable')?'account_disabled':'sessions_revoked');$this->info('Staff access updated.');
 });
+
+Artisan::command('verdleaf:release-check',function(){
+ $checks=[
+  'Production environment'=>app()->environment('production'),
+  'Debug disabled'=>!config('app.debug'),
+  'Approved HTTPS canonical host'=>rtrim((string)config('app.url'),'/')==='https://verdleaf.com',
+  'Application encryption key configured'=>strlen((string)config('app.key'))>20,
+  'Preview disabled only for release'=>!config('verdleaf.preview'),
+  'MySQL configured'=>config('database.default')==='mysql',
+  'Secure and HTTP-only session cookies'=>config('session.secure')===true&&config('session.http_only')===true,
+  'Mandatory staff MFA'=>\App\Services\StaffSecurity::required(),
+  'Sales notification recipient configured'=>filter_var(config('verdleaf.sales_email'),FILTER_VALIDATE_EMAIL)!==false,
+  'Real mail transport configured'=>in_array(config('mail.default'),['smtp','ses','mailgun','postmark','resend'],true),
+ ];
+ try{
+  \Illuminate\Support\Facades\DB::connection()->getPdo();
+  $checks['Database connection']=true;
+  $checks['At least one enabled MFA-enrolled administrator']=User::where('role','admin')->whereNull('disabled_at')->whereNotNull('totp_secret')->exists();
+  $checks['No enabled staff without MFA enrollment']=!User::whereNull('disabled_at')->whereNull('totp_secret')->exists();
+  $checks['At least one approved bilingual product']=\App\Models\Product::where('status','published')->whereNotNull('reviewed_at')->whereNotNull('name_ar')->where('name_ar','<>','')->whereNotNull('description_ar')->where('description_ar','<>','')->exists();
+ }catch(\Throwable $e){$checks['Database and release records available']=false;}
+ $this->table(['Release prerequisite','Status'],array_map(fn($name,$ok)=>[$name,$ok?'PASS':'BLOCKED'],array_keys($checks),array_values($checks)));
+ $this->warn('Configuration checks only: does not verify DNS, real mail delivery, backup restore, security testing, content completeness or client approval.');
+ if(in_array(false,$checks,true)){$this->error('Release prerequisites incomplete.');return 1;}
+ $this->info('Configuration prerequisites passed. Complete the manual launch acceptance checklist.');return 0;
+})->purpose('Read-only production configuration and minimum data preflight; never exposes secrets');
