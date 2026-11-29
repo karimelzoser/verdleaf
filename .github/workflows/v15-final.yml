@@ -1,0 +1,52 @@
+name: V15 final acceptance and isolated production SEO lab
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v15-audit.mjs','scripts/v15-performance.mjs','.github/workflows/v15-final.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.56.1 axe-core@4.10.3
+      - run: npx playwright install --with-deps chromium
+      - run: node --check preview/site.js && node --check preview/motion.js && node --check preview/admin-demo.js
+      - run: python scripts/v14-approval.py
+      - run: node scripts/v15-audit.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v15-accessibility
+          path: visual-evidence/
+  seo-lab:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - run: pip install beautifulsoup4
+      - run: python scripts/seo-validate.py preview --production-output /tmp/verdleaf-release-candidate --approved-domain https://verdleaf.com/ --approve-indexing
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.56.1 lighthouse@12
+      - run: npx playwright install --with-deps chromium
+      - name: Measure isolated candidate only
+        run: SITE_ROOT=/tmp/verdleaf-release-candidate node scripts/v15-performance.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v15-lighthouse-candidate
+          path: performance-evidence/

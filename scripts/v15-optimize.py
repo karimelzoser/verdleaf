@@ -36,10 +36,10 @@ s=s.replace('media-manifest.js?v=10','media-manifest.js?v=15').replace('site.js?
 s=re.sub(r'<img\b[^>]*>',lambda m:m.group(0) if 'loading=' in m.group(0) or 'id="logo"' in m.group(0) or 'logo-transparent.png' in m.group(0) else m.group(0)[:-1]+' loading="lazy" decoding="async">',s)
 # First paint is never hidden by a full-screen loading overlay.
 s=s.replace('document.documentElement.classList.add("booting");','document.documentElement.classList.add("booting");')
-p.write_text(s)
+s=s.replace("this.media=\\'all\\'","this.media='all'");p.write_text(s)
 p=root/'motion.js';s=p.read_text()
 s=s.replace("Math.max(0,350-(performance.now()-boot))","0").replace("if(document.readyState==='complete')release();else window.addEventListener('load',release,{once:true});setTimeout(release,1700);","release();")
-s=s.replace("const layers=[$('heroImage'),$('heroNext')];","const layers=[$('heroImage'),$('heroNext')];const delivery=p=>matchMedia('(max-width: 820px)').matches&&p.mobilePath?p.mobilePath:p.path;")
+if 'const delivery=' not in s:s=s.replace("const layers=[$('heroImage'),$('heroNext')];","const layers=[$('heroImage'),$('heroNext')];const delivery=p=>matchMedia('(max-width: 820px)').matches&&p.mobilePath?p.mobilePath:p.path;")
 s=s.replace('JSON.stringify(photos[slide].path)','JSON.stringify(delivery(photos[slide]))').replace('JSON.stringify(photos[0].path)','JSON.stringify(delivery(photos[0]))').replace("img.src=photo.path;img.alt","img.src=photo.path;img.loading='lazy';img.decoding='async';img.alt")
 p.write_text(s)
 p=root/'site.js';s=p.read_text().replace("JSON.stringify(p.path)+')'","JSON.stringify(id==='heroImage'&&matchMedia('(max-width: 820px)').matches&&p.mobilePath?p.mobilePath:p.path)+')'")
@@ -62,7 +62,8 @@ for record in manifest['pages']:
  if not record['path']:continue
  p=root/record['path']/'index.html';soup=BeautifulSoup(p.read_text(),'html.parser')
  depth=len(record['path'].strip('/').split('/'));prefix='../'*depth
- link=soup.new_tag('link',rel='icon',href=prefix+'favicon.ico');soup.head.append(link)
+ if not soup.select_one('link[rel=icon]'):
+  link=soup.new_tag('link',rel='icon',href=prefix+'favicon.ico');soup.head.append(link)
  for tag in soup.select('link[rel=stylesheet]'):
   if 'seo.css' in tag.get('href',''):tag['href']=prefix+'seo.css?v=2'
  for img in soup.select('.seo-grid article a img'):
