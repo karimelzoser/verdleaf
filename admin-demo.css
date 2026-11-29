@@ -14,3 +14,5 @@
 main header small,.metric em{color:#4c6446}
 .approval-kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.approval-kit article{border:1px solid #dce5d6;padding:15px;border-radius:10px;background:#f4f7ef}.approval-kit h3{margin:0 0 6px;font-size:16px}.approval-kit a{display:inline-block;margin:8px 0;text-decoration:none}.approval-kit p{font-size:13px}@media(max-width:620px){.approval-kit{grid-template-columns:1fr}}
 .approval-kit article p{color:#4b6246}
+
+.approval-kit article p{color:#4b6246}
