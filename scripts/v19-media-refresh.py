@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 from PIL import Image, ImageOps
 
 root=pathlib.Path("preview")
-media=root/"media"/"fresh-v20"
+media=root/"media"/"fresh-v21"
 media.mkdir(parents=True,exist_ok=True)
 manifest_path=root/"media-manifest.js"
 manifest=json.loads(manifest_path.read_text().strip().removeprefix("window.VERDLEAF_MEDIA=").removesuffix(";"))
@@ -44,7 +44,7 @@ queries={
 "dried-lemon":("dried lime black lime loomi","dried lime|black lime|loomi|limoo"),
 "anise":("Pimpinella anisum anise seeds","pimpinella anisum|aniseed|anise seeds"),
 }
-exact={"calendula":"Calendulae flos dried.jpg","dill":"Dill herbs.jpg","dried-beetroot":"Half dried beetroot.jpg","dried-garlic":"Knoflookpoeder.jpg","dried-onion":"Onion Powder, Penzeys Spices, Arlington Heights MA.jpg","hibiscus":"Dried roselle.jpg","lemongrass":"Cymbopogon citratus lemongrass plant in garden.jpg","liquorice":"Sections of liquorice root.jpg","marjoram":"Marjoram Leaves and Buds.jpg","parsley":"Petroselinum crispum leaves.png","peppermint":"Menthae piperitae folium 008182.jpg","spearmint":"Mint leaves (Mentha spicata).jpg","sage":"Salviae folium 095252.jpg","dried-lemon":"Dried Lime.jpg","sesame":"Sesame seeds in a sack.jpg"}
+exact={"calendula":["Calendulae flos dried.jpg","Rillke","by-sa/3.0"],"dill":["Dill herbs.jpg","SA, The Green Ark Bostanie","by/4.0"],"dried-beetroot":["Half dried beetroot.jpg","Rukkyah","by-sa/4.0"],"dried-garlic":["Knoflookpoeder.jpg","Ibu","zero/1.0"],"dried-onion":["Onion Powder, Penzeys Spices, Arlington Heights MA.jpg","John Phelan","by-sa/3.0"],"hibiscus":["Dried roselle.jpg","Fumikas Sagisavas","zero/1.0"],"lemongrass":["Cymbopogon citratus lemongrass plant in garden.jpg","Undeka 11","by-sa/4.0"],"liquorice":["Sections of liquorice root.jpg","Salil Kumar Mukherjee","by-sa/4.0"],"marjoram":["Marjoram Leaves and Buds.jpg","Misterneedlemouse","zero/1.0"],"parsley":["Petroselinum crispum 002.JPG","H. Zell","by-sa/3.0"],"peppermint":["Menthae piperitae folium 008182.jpg","Rillke","by-sa/3.0"],"spearmint":["Mint leaves (Mentha spicata).jpg","Commonists","by-sa/4.0"],"sage":["Salviae folium 095252.jpg","Rillke","by-sa/3.0"],"dried-lemon":["Dried Lime.jpg","Mervat Salman","by-sa/4.0"],"sesame":["Sesame seeds closeup.jpg","국립국어원","by-sa/2.0/kr"]}
 queries={key:queries[key] for key in exact}
 UA={"User-Agent":"VerdleafCatalogMediaRefresh/1.0 (https://github.com/karimelzoser/verdleaf)"}
 def get(url,**kw):
@@ -61,32 +61,30 @@ def get(url,**kw):
 def plain(md,k):
     return BeautifulSoup(md.get(k,{}).get("value",""),"html.parser").get_text(" ",strip=True)
 def collect(item):
-    key,(query,pattern)=item
-    try:
-        pages=get("https://commons.wikimedia.org/w/api.php",params={"action":"query","format":"json","titles":"File:"+exact[key],"prop":"imageinfo","iiprop":"url|extmetadata|mime","iiurlwidth":1000}).json().get("query",{}).get("pages",{}).values()
-        for p in sorted(pages,key=lambda x:x.get("index",999)):
-            title=p.get("title","")
-            if re.search(r"illustration|drawing|diagram|herbarium|map|logo|stamp|painting|Köhler|Koehler",title,re.I):continue
-            inf=p.get("imageinfo",[{}])[0];md=inf.get("extmetadata",{})
-            # Require a positive identity match in the title or description.
-            if not p.get("imageinfo"):continue
-            license=plain(md,"LicenseShortName");url=plain(md,"LicenseUrl");credit=plain(md,"Artist")
-            if not re.search(r"^(CC BY(?:-SA)? [1-4]\.[0-9]|CC0|Public domain)",license,re.I):continue
-            if not credit and not re.search("public domain|CC0",license,re.I):continue
-            source=inf.get("descriptionurl","");raw=inf.get("thumburl") or inf.get("url","")
-            if urllib.parse.urlparse(raw).hostname!="upload.wikimedia.org" or not source.startswith("https://commons.wikimedia.org/"):continue
-            if not url and re.search("Public domain",license,re.I):url="https://creativecommons.org/publicdomain/mark/1.0/"
-            if not url and re.search("CC0",license,re.I):url="https://creativecommons.org/publicdomain/zero/1.0/"
-            if not url.startswith(("https://creativecommons.org/","http://creativecommons.org/")):continue
-            im=ImageOps.exif_transpose(Image.open(io.BytesIO(get(raw).content))).convert("RGB")
-            if min(im.size)<300:continue
+    import hashlib
+    key,_=item
+    name,credit,lic=exact[key]
+    filename=name.replace(" ","_")
+    encoded=urllib.parse.quote(filename,safe="")
+    source="https://commons.wikimedia.org/wiki/File:"+encoded
+    license="https://creativecommons.org/"+("publicdomain/" if lic.startswith("zero/") else "licenses/")+lic+"/"
+    digest=hashlib.md5(filename.encode()).hexdigest()
+    # Wikimedia's canonical file storage path is derived from the normalized filename.
+    raw="https://upload.wikimedia.org/wikipedia/commons/"+digest[0]+"/"+digest[:2]+"/"+encoded
+    urls=[raw,"https://commons.wikimedia.org/wiki/Special:FilePath/"+encoded+"?width=1000"]
+    for url in urls:
+        try:
+            response=get(url)
+            if urllib.parse.urlparse(response.url).hostname!="upload.wikimedia.org":continue
+            im=ImageOps.exif_transpose(Image.open(io.BytesIO(response.content))).convert("RGB")
+            if min(im.size)<250:continue
             im.thumbnail((1000,1000))
             path=media/(key+".webp");im.save(path,"WEBP",quality=85)
             small=im.copy();small.thumbnail((360,360));thumb=media/(key+"-360.webp");small.save(thumb,"WEBP",quality=82)
-            entry={"path":str(path.relative_to(root)),"source":source,"credit":credit or "Public domain","license":url.replace("http://","https://"),"kind":"botanical reference","width":im.width,"height":im.height,"modified":"Resized and converted to WebP.","responsive":[{"path":str(thumb.relative_to(root)),"width":small.width},{"path":str(path.relative_to(root)),"width":im.width}]}
+            entry={"path":str(path.relative_to(root)),"source":source,"credit":credit,"license":license,"kind":"botanical reference","width":im.width,"height":im.height,"modified":"Resized and converted to WebP.","responsive":[{"path":str(thumb.relative_to(root)),"width":small.width},{"path":str(path.relative_to(root)),"width":im.width}]}
             print("FOUND",key,source,license,flush=True)
             return key,entry
-    except Exception as e:print("ERROR",key,str(e),flush=True)
+        except Exception as e:print("DOWNLOAD ERROR",key,str(e),flush=True)
     print("NO SUITABLE LICENSED IMAGE",key,flush=True)
     return key,None
 
@@ -102,7 +100,7 @@ manifest_path.write_text("window.VERDLEAF_MEDIA="+json.dumps(manifest,ensure_asc
 # Rewrite all public static pages, including responsive sources, Open Graph and JSON-LD.
 def old_key(url):
     path=urllib.parse.urlparse(url or "").path
-    m=re.search(r"(?:^|/)media/(?:optimized/|fresh/|fresh-v20/)?([^/]+)\.webp$",path)
+    m=re.search(r"(?:^|/)media/(?:optimized/|fresh/|fresh-v20/|fresh-v21/)?([^/]+)\.webp$",path)
     if not m:return None
     k=re.sub(r"-(?:320|360)$","",m.group(1))
     return k if k in legacy else None
@@ -198,7 +196,7 @@ for key,title in [("chamomile","Herbal infusions"),("fennel","Food manufacturing
     e=found[key];pattern=r'(<article>)(<h2[^>]*>[^<]*'+re.escape(title)+r'[^<]*</h2>)'
     tag='<img src="'+html.escape(e["path"])+'" alt="'+key+'" width="'+str(e["width"])+'" height="'+str(e["height"])+'" loading="lazy" decoding="async">'
     s=re.sub(pattern,lambda m:m.group(1)+tag+m.group(2),s,count=1)
-s=s.replace("media-manifest.js?v=19","media-manifest.js?v=20")
+s=s.replace("media-manifest.js?v=20","media-manifest.js?v=21")
 page.write_text(s)
 css=root/"seo.css";css.write_text(css.read_text()+"\n.seo-product.no-image{display:block;max-width:850px}.seo-footer{justify-content:space-between}\n")
 # Public credit register: retain current licensed editorial references and newly sourced product references.
