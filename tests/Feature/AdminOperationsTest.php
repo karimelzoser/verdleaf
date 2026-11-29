@@ -9,18 +9,21 @@ class AdminOperationsTest extends TestCase{
  use RefreshDatabase;
  private function admin():User{return User::create(['name'=>'Synthetic admin','email'=>'admin-ops@example.test','password'=>'test-only-long-password','role'=>'admin']);}
  public function test_product_variant_crop_and_approval_workflow():void{
-  $this->actingAs($this->admin())->post('/admin/products',['name'=>'QA botanical','category'=>'Herbs'])->assertRedirect();
-  $p=Product::where('slug','qa-botanical')->firstOrFail();
-  $this->assertSame('draft',$p->status);
-  $payload=['name'=>$p->name,'description'=>'Synthetic review content','source_url'=>'https://example.test/reference','status'=>'published','name_ar'=>'اختبار','description_ar'=>'محتوى اختباري'];
+  Storage::fake('local');$this->actingAs($this->admin());
+  Storage::disk('local')->put('approved-media/qa.png',base64_decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jACsAAAAASUVORK5CYII='));
+  $media=\App\Models\MediaAsset::create(['path'=>'approved-media/qa.png','mime'=>'image/png','alt'=>'Synthetic test fixture','credit'=>'Test fixture only','status'=>'published']);
+  $this->post('/admin/products',['name'=>'QA botanical','category'=>'Herbs'])->assertRedirect();
+  $p=Product::where('slug','qa-botanical')->firstOrFail();$this->assertSame('draft',$p->status);
+  $payload=['name'=>$p->name,'description'=>'Synthetic review content','source_url'=>'https://example.test/reference','status'=>'published','name_ar'=>'اختبار','description_ar'=>'محتوى اختباري','origin'=>'Synthetic region','botanical_name'=>'Synthetic botanical','media_asset_id'=>$media->id];
   $this->post('/admin/products/'.$p->id,$payload)->assertSessionHasErrors('approved');
-  $this->post('/admin/products/'.$p->id,$payload+['approved'=>1])->assertRedirect();$this->assertSame('published',$p->fresh()->status);
+  $this->post('/admin/products/'.$p->id,$payload+['approved'=>1])->assertSessionHasErrors('status');
   $this->post('/admin/products/'.$p->id.'/variants',['sku'=>'QA-1','form'=>'Whole'])->assertRedirect();$v=Variant::where('sku','QA-1')->firstOrFail();
-  $this->post('/admin/variants/'.$v->id,['form'=>'Whole','status'=>'published','approved'=>1,'specifications'=>"Grade A\nTest only",'packaging'=>'Synthetic packing','form_ar'=>'كامل','description_ar'=>'بيانات اختبار','specifications_ar'=>'مواصفات اختبار','packaging_ar'=>'تعبئة اختبار'])->assertRedirect();
+  $this->post('/admin/variants/'.$v->id,['form'=>'Whole','status'=>'published','approved'=>1,'grade'=>'Synthetic grade','description'=>'Synthetic form','media_asset_id'=>$media->id,'specifications'=>"Grade A\nTest only",'packaging'=>'Synthetic packing','form_ar'=>'كامل','description_ar'=>'بيانات اختبار','specifications_ar'=>'مواصفات اختبار','packaging_ar'=>'تعبئة اختبار'])->assertRedirect()->assertSessionHasNoErrors();
   $this->assertSame('published',$v->fresh()->status);
   $this->assertSame('كامل',$v->fresh()->form_ar);
   $this->assertSame(['مواصفات اختبار'],$v->fresh()->specifications_ar);
   $this->assertSame(['تعبئة اختبار'],$v->fresh()->packaging_ar);
+  $this->post('/admin/products/'.$p->id,$payload+['approved'=>1])->assertRedirect()->assertSessionHasNoErrors();$this->assertSame('published',$p->fresh()->status);
   $crop=['product_id'=>$p->id,'region'=>'Test region','crop_year'=>2026,'month'=>4,'stage'=>'harvest','source_url'=>'https://example.test/calendar','status'=>'published'];
   $this->post('/admin/crop-periods',$crop)->assertSessionHasErrors('approved');$this->post('/admin/crop-periods',$crop+['approved'=>1])->assertRedirect();
   $this->assertDatabaseHas('crop_periods',['product_id'=>$p->id,'status'=>'published']);$this->get('/crop-calendar?year=2026')->assertOk()->assertSee('Test region');
