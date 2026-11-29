@@ -9,17 +9,16 @@ function observe(){const visible=document.querySelector('.view:not([hidden])');i
 const observer=new MutationObserver(()=>{requestAnimationFrame(observe)});observer.observe($('content'),{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});observe();
 let scrollPending=false;window.addEventListener('scroll',()=>{if(!scrollPending){scrollPending=true;requestAnimationFrame(()=>{root.style.setProperty('--progress',String(scrollY/Math.max(1,root.scrollHeight-innerHeight)));scrollPending=false})}},{passive:true});
 const photos=[media.photos?.hero,...(media.photos?.slides||[]),media.photos?.editorial].filter(p=>p?.path).filter((p,i,a)=>a.findIndex(x=>x.path===p.path)===i);
-let slide=0,paused=reduced.matches,activeLayer=0,timer=null,visible=true;
+let slide=0,activeLayer=0;
 const layers=[$('heroImage'),$('heroNext')];const delivery=p=>matchMedia('(max-width: 820px)').matches&&p.mobilePath?p.mobilePath:p.path;
 function showSlide(i){if(photos.length<2)return;slide=(i+photos.length)%photos.length;const next=1-activeLayer;layers[next].style.backgroundImage='url('+JSON.stringify(delivery(photos[slide]))+')';layers[next].style.opacity='1';layers[activeLayer].style.opacity='0';activeLayer=next;$('heroIndex').textContent=String(slide+1).padStart(2,'0')+' / '+String(photos.length).padStart(2,'0')}
-function schedule(){clearInterval(timer);if(!paused&&visible&&!document.hidden&&photos.length>1)timer=setInterval(()=>showSlide(slide+1),6500)}
-function pauseLabel(){const ar=root.lang==='ar';$('heroPause').textContent=paused?(ar?'تشغيل عرض الصور':'Play slideshow'):(ar?'إيقاف عرض الصور مؤقتاً':'Pause slideshow');$('heroPause').setAttribute('aria-pressed',String(paused))}
+function schedule(){}
+function pauseLabel(){const ar=root.lang==='ar';$('heroPrev').textContent=ar?'›':'‹';$('heroNextBtn').textContent=ar?'‹':'›';$('heroPrev').setAttribute('aria-label',ar?'الصورة السابقة':'Previous photograph');$('heroNextBtn').setAttribute('aria-label',ar?'الصورة التالية':'Next photograph');$('heroIndex').dir='ltr'}
 if(photos.length){layers[0].style.backgroundImage='url('+JSON.stringify(delivery(photos[0]))+')';$('heroIndex').textContent='01 / '+String(photos.length).padStart(2,'0')}
 $('heroControls').hidden=photos.length<2;
-for(const id of ['heroPrev','heroNextBtn','heroPause'])$(id).disabled=photos.length<2;
-$('heroPrev').onclick=()=>{showSlide(slide-1);schedule()};$('heroNextBtn').onclick=()=>{showSlide(slide+1);schedule()};$('heroPause').onclick=()=>{paused=!paused;pauseLabel();schedule()};pauseLabel();
-if('IntersectionObserver'in window)new IntersectionObserver(e=>{visible=e[0].isIntersecting;schedule()},{threshold:.15}).observe($('livingHero')||$('home'));
-document.addEventListener('visibilitychange',schedule);reduced.addEventListener?.('change',()=>{paused=reduced.matches;pauseLabel();schedule();if(reduced.matches){root.classList.remove('motion-ready');io?.disconnect()}});schedule();
+for(const id of ['heroPrev','heroNextBtn'])$(id).disabled=photos.length<2;
+$('heroPrev').onclick=()=>{showSlide(slide-1);schedule()};$('heroNextBtn').onclick=()=>{showSlide(slide+1);schedule()};pauseLabel();schedule()};pauseLabel();
+document.addEventListener('visibilitychange',schedule);reduced.addEventListener?.('change',()=>{pauseLabel();schedule();if(reduced.matches){root.classList.remove('motion-ready');io?.disconnect()}});schedule();
 function navState(){const view=document.querySelector('.view:not([hidden])')?.id;document.querySelectorAll('#navLinks a,.mobile-dock a').forEach(a=>{if(a.hash==='#'+view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});observe()}
 const steps=[['Cultivation','الزراعة','Discuss crop origin, plant part and growing region with the export team.','ناقش منشأ المحصول والجزء النباتي ومنطقة الزراعة.','basil'],['Harvest','الحصاد','Confirm the current harvest window and crop year before planning supply.','أكد موسم الحصاد والسنة الزراعية قبل التخطيط للتوريد.','chamomile'],['Commercial form','الشكل التجاري','Choose the whole, cut or powdered form to enquire about.','اختر الشكل الكامل أو المقطع أو المسحوق للاستفسار.','hibiscus'],['Quality requirements','متطلبات الجودة','Request current documentation, scope and the technical tests relevant to your intended use.','اطلب المستندات الحالية ونطاقها والاختبارات الفنية المناسبة.','fennel'],['Packaging','التعبئة','Specify quantity, pack weight and packaging material in the sourcing request.','حدد الكمية ووزن العبوة وخامة التعبئة.','dried-garlic'],['Export','التصدير','Agree destination, delivery terms and lead time before confirming the order.','اتفق على الوجهة وشروط التسليم والمدة قبل تأكيد الطلب.','sesame']];
 let journeyStep=0;

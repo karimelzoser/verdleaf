@@ -118,3 +118,32 @@ footer .brand img{width:182px;height:48px;object-fit:contain}.motion-preferences
 /* V18: editorial text-first cards when photography is not approved; no substitute image boxes. */.product-card.text-product{min-height:220px;display:flex;flex-direction:column;padding-block-start:18px}.product-card.text-product .card-end{margin-top:auto}.product-layout.text-product-detail{display:block;max-width:920px;margin-inline:auto}.text-product-detail .product-info{max-width:100%}.cert-grid:empty{display:none}.category:not(:has(img)){background:linear-gradient(145deg,#193e2c,#315b41)}.solution-grid article:not(:has(img)){padding-top:24px}.mini-basket:empty{display:none}
 
 .form-thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin-top:12px}.form-thumbs button{border:1px solid #d0dac8;background:#f8f6ee;padding:6px;border-radius:10px;cursor:pointer;color:#26422f;font:inherit;font-size:12px;text-align:center}.form-thumbs button[aria-pressed=true]{outline:2px solid #416d45;outline-offset:1px}.form-thumbs img{width:100%;height:auto!important;aspect-ratio:4/3;object-fit:contain;border-radius:6px}.form-collection{margin:30px 0}.form-collection-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.form-collection-grid article{padding:12px;border:1px solid #d4dfcd;border-radius:14px;background:#fffef7}.form-collection-grid img{display:block;width:100%;height:auto;border-radius:9px}.form-collection-grid small{font-size:11px;color:#53684e}.form-collection-grid h3{font-size:17px;margin:8px 0}.form-collection-grid p{font-size:13px}.product-visual>img{object-fit:contain!important;aspect-ratio:4/3;height:auto!important}
+
+/* V25: logical RTL layout, mirrored visual motion, accessible finite entrance motion. */
+.living-hero .living-photo{animation:land-breathe 4.4s ease-in-out 1 alternate both}
+.living-atmosphere{animation:atmosphere 4.4s ease-in-out 1 alternate both}
+.live-dot,.scroll-line{animation-iteration-count:1!important;animation-duration:3s!important}
+html[dir=rtl] .living-hero .living-photo{background-position:30% 50%;transform-origin:30% center;animation-name:land-breathe-rtl}
+html[dir=rtl] .living-atmosphere{background:radial-gradient(ellipse at 25% 20%,#ffdd8d43,transparent 48%),radial-gradient(ellipse at 75% 70%,#b5d88e22,transparent 50%);animation-name:atmosphere-rtl}
+@keyframes land-breathe-rtl{from{transform:scale(1.025) translate(var(--mx,0px),var(--my,0px))}to{transform:scale(1.07) translate(var(--mx,0px),var(--my,0px))}}
+@keyframes atmosphere-rtl{from{transform:translateX(1%) scale(1)}to{transform:translateX(-1%) scale(1.04)}}
+html[dir=rtl] .living-content{text-align:right;direction:rtl}
+html[dir=rtl] .living-content h1{margin-inline-start:0;margin-inline-end:auto;max-width:16ch;text-align:right;line-height:1.22;letter-spacing:0}
+html[dir=rtl] .living-content p{margin-inline-start:0;margin-inline-end:auto;max-width:48ch;line-height:1.85;text-align:right}
+html[dir=rtl] .living-content .actions{justify-content:flex-start}
+html[dir=rtl] .living-foot{direction:rtl}
+html[dir=rtl] .living-kicker{letter-spacing:0}
+html[dir=rtl] .living-content>*{animation-name:living-enter-rtl}
+@keyframes living-enter-rtl{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}
+html[dir=rtl] .origin-art{direction:rtl}
+html[dir=rtl] .arrow{transform:scaleX(-1)}
+html[dir=rtl] .passport-identity em{direction:ltr;unicode-bidi:isolate;display:inline-block}
+html[dir=rtl] .passport-facts,html[dir=rtl] .detail-list,html[dir=rtl] .product-info{text-align:right}
+html[dir=rtl] .form-thumbs{direction:rtl}
+html[dir=rtl] .form-thumbs button{line-height:1.65}
+html[dir=rtl] .origin-caption{letter-spacing:0}
+html[dir=rtl] input[type=email],html[dir=rtl] input[type=tel]{direction:ltr;text-align:right}
+.living-foot .hero-controls{display:flex!important}
+.living-foot .hero-controls[hidden]{display:none!important}
+@media(max-width:820px){html[dir=rtl] .living-hero .living-photo{background-position:42% center}html[dir=rtl] .living-content h1{font-size:clamp(2.7rem,10vw,4.6rem);max-width:14ch}html[dir=rtl] .living-content p{font-size:clamp(.95rem,3.8vw,1.15rem)}}
+@media(prefers-reduced-motion:reduce){.living-hero .living-photo,.living-atmosphere,.living-content>*{animation:none!important;transform:none!important}}
