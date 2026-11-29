@@ -1,8 +1,8 @@
 {
   "products": 44,
   "forms": 122,
-  "formPhotographs": 35,
-  "ingredientPhotoFallbacks": 87,
+  "formPhotographs": 37,
+  "ingredientPhotoFallbacks": 85,
   "illustrationsPublished": 0,
   "missingExactFormPhotographs": [
     {
@@ -96,10 +96,6 @@
     {
       "product": "Rosemary",
       "form": "Powder"
-    },
-    {
-      "product": "Sage",
-      "form": "Whole leaves"
     },
     {
       "product": "Sage",
@@ -324,10 +320,6 @@
     {
       "product": "Savory",
       "form": "Powder"
-    },
-    {
-      "product": "Tarragon",
-      "form": "Whole leaves"
     },
     {
       "product": "Tarragon",
