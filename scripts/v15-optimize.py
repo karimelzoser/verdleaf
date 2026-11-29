@@ -30,7 +30,7 @@ logo.thumbnail((48,48));logo.save(root/'favicon.ico',sizes=[(16,16),(32,32),(48,
 p=root/'index.html';s=p.read_text()
 s=s.replace('<link rel="preload" as="image" href="media/reference-flowers-field.webp" fetchpriority="high">',f'<link rel="icon" href="favicon.ico"><link rel="preload" as="image" href="{mobile}" media="(max-width: 820px)" fetchpriority="high"><link rel="preload" as="image" href="{hero["path"]}" media="(min-width: 821px)" fetchpriority="high">')
 # Avoid a render-blocking external stylesheet; keep typefaces and fallback typography.
-s=re.sub(r'<link rel="stylesheet" href="(https://fonts.googleapis.com/[^"]+)">',r'<link rel="stylesheet" href="\1" media="print" onload="this.media=\'all\'"><noscript><link rel="stylesheet" href="\1"></noscript>',s,count=1)
+s=re.sub(r'<link rel="stylesheet" href="(https://fonts.googleapis.com/[^"]+)">',lambda m: '<link rel="stylesheet" href="'+m.group(1)+'" media="print" onload="this.media=\'all\'"><noscript><link rel="stylesheet" href="'+m.group(1)+'"></noscript>',s,count=1)
 s=s.replace('id="heroImage"></div>',f'id="heroImage" style="background-image:url({hero["path"]})"></div>')
 s=s.replace('media-manifest.js?v=10','media-manifest.js?v=15').replace('site.js?v=17','site.js?v=18').replace('motion.js?v=6','motion.js?v=7').replace('compact.css?v=6','compact.css?v=7')
 s=re.sub(r'<img\b[^>]*>',lambda m:m.group(0) if 'loading=' in m.group(0) or 'id="logo"' in m.group(0) or 'logo-transparent.png' in m.group(0) else m.group(0)[:-1]+' loading="lazy" decoding="async">',s)
