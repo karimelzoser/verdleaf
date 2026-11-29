@@ -1,8 +1,9 @@
 {
   "products": 44,
   "forms": 122,
-  "formPhotographs": 39,
-  "ingredientPhotoFallbacks": 83,
+  "formPhotographs": 38,
+  "formReferencePhotographs": 2,
+  "ingredientPhotoFallbacks": 82,
   "illustrationsPublished": 0,
   "missingExactFormPhotographs": [
     {
@@ -136,6 +137,10 @@
     {
       "product": "Chamomile",
       "form": "Powder"
+    },
+    {
+      "product": "Calendula",
+      "form": "Whole flowers"
     },
     {
       "product": "Calendula",
