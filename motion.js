@@ -15,6 +15,7 @@ function showSlide(i){if(photos.length<2)return;slide=(i+photos.length)%photos.l
 function schedule(){clearInterval(timer);if(!paused&&visible&&!document.hidden&&photos.length>1)timer=setInterval(()=>showSlide(slide+1),6500)}
 function pauseLabel(){const ar=root.lang==='ar';$('heroPause').textContent=paused?(ar?'تشغيل عرض الصور':'Play slideshow'):(ar?'إيقاف عرض الصور مؤقتاً':'Pause slideshow');$('heroPause').setAttribute('aria-pressed',String(paused))}
 if(photos.length){layers[0].style.backgroundImage='url('+JSON.stringify(delivery(photos[0]))+')';$('heroIndex').textContent='01 / '+String(photos.length).padStart(2,'0')}
+$('heroControls').hidden=photos.length<2;
 for(const id of ['heroPrev','heroNextBtn','heroPause'])$(id).disabled=photos.length<2;
 $('heroPrev').onclick=()=>{showSlide(slide-1);schedule()};$('heroNextBtn').onclick=()=>{showSlide(slide+1);schedule()};$('heroPause').onclick=()=>{paused=!paused;pauseLabel();schedule()};pauseLabel();
 if('IntersectionObserver'in window)new IntersectionObserver(e=>{visible=e[0].isIntersecting;schedule()},{threshold:.15}).observe($('livingHero')||$('home'));
