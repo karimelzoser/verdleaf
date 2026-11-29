@@ -1,0 +1,29 @@
+name: V36 reviewed genuine photography update
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v36-reviewed-photos.py','.github/workflows/v36-reviewed-photos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - run: pip install requests pillow beautifulsoup4
+      - run: python scripts/v36-reviewed-photos.py
+      - run: node --check preview/catalogue.js && node --check preview/media-manifest.js
+      - run: python scripts/seo-validate.py preview
+      - name: Publish reviewed images
+        working-directory: preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || git commit -m "V36 reviewed internet photography and corrected form classifications"
+          git push origin HEAD:gh-pages
