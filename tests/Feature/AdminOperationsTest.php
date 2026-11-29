@@ -25,6 +25,16 @@ class AdminOperationsTest extends TestCase{
   $this->post('/admin/crop-periods',$crop)->assertSessionHasErrors('approved');$this->post('/admin/crop-periods',$crop+['approved'=>1])->assertRedirect();
   $this->assertDatabaseHas('crop_periods',['product_id'=>$p->id,'status'=>'published']);$this->get('/crop-calendar?year=2026')->assertOk()->assertSee('Test region');
  }
+ public function test_production_rejects_unverified_form_and_product_publication():void{
+  config(['verdleaf.preview'=>false]);$this->actingAs($this->admin());
+  $this->post('/admin/products',['name'=>'QA unverified','category'=>'Herbs'])->assertRedirect();
+  $p=Product::where('slug','qa-unverified')->firstOrFail();
+  $this->post('/admin/products/'.$p->id,['name'=>$p->name,'name_ar'=>'اختبار','description'=>'Synthetic test','description_ar'=>'اختبار','status'=>'published','approved'=>1])->assertSessionHasErrors('status');
+  $this->post('/admin/products/'.$p->id.'/variants',['sku'=>'QA-UNVERIFIED','form'=>'Whole'])->assertRedirect();
+  $v=Variant::where('sku','QA-UNVERIFIED')->firstOrFail();
+  $this->post('/admin/variants/'.$v->id,['form'=>'Whole','status'=>'published','approved'=>1])->assertSessionHasErrors('status');
+  $this->assertSame('draft',$p->fresh()->status);$this->assertSame('draft',$v->fresh()->status);
+ }
  public function test_certification_evidence_and_expiry():void{
   $this->actingAs($this->admin());$d=['type'=>'certificate','title'=>'Synthetic certificate','body'=>'Test only','status'=>'published','approved'=>1];
   $this->post('/admin/content',$d)->assertSessionHasErrors(['issuer','expires_at']);

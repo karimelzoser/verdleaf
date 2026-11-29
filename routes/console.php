@@ -51,7 +51,11 @@ Artisan::command('verdleaf:release-check',function(){
   $checks['Database connection']=true;
   $checks['At least one enabled MFA-enrolled administrator']=User::where('role','admin')->whereNull('disabled_at')->whereNotNull('totp_secret')->exists();
   $checks['No enabled staff without MFA enrollment']=!User::whereNull('disabled_at')->whereNull('totp_secret')->exists();
-  $checks['At least one approved bilingual product']=\App\Models\Product::where('status','published')->whereNotNull('reviewed_at')->whereNotNull('name_ar')->where('name_ar','<>','')->whereNotNull('description_ar')->where('description_ar','<>','')->exists();
+  $checks['At least 44 approved products']=\App\Models\Product::where('status','published')->count()>=44;
+  $checks['At least 122 approved commercial forms']=\App\Models\Variant::where('status','published')->count()>=122;
+  $checks['All published products and forms meet commercial data and photo gates']=\App\Models\Product::where('status','published')->get()->every(fn($p)=>!\App\Services\CommercialReadiness::productMissing($p));
+  $checks['Approved privacy information']=\App\Models\ContentEntry::where('type','privacy')->where('status','published')->whereNotNull('title_ar')->whereNotNull('body_ar')->exists();
+  $checks['No published expired certificates']=!\App\Models\ContentEntry::where('type','certificate')->where('status','published')->where('expires_at','<',today())->exists();
  }catch(\Throwable $e){$checks['Database and release records available']=false;}
  $this->table(['Release prerequisite','Status'],array_map(fn($name,$ok)=>[$name,$ok?'PASS':'BLOCKED'],array_keys($checks),array_values($checks)));
  $this->warn('Configuration checks only: does not verify DNS, real mail delivery, backup restore, security testing, content completeness or client approval.');

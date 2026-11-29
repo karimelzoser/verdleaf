@@ -1,0 +1,5 @@
+# Production completion gates
+
+Run `php artisan verdleaf:release-check` on the actual intended production host after the client approves the catalogue. This is a read-only preflight; it does not publish records or change DNS. The 44-product and 122-form scope is a minimum, not a claim of availability. The CMS rejects incomplete production publication, including missing bilingual requirements and approved photograph files. Actual image identity and commercial specifications remain subject to staff approval. Real company certificates, facility photography, crop schedules, event records, confirmed markets, SMTP delivery, security review, backups and actual Search Console ownership require operational acceptance.
+
+The GitHub Pages dashboard is a nonpersistent demo; no browser-storage data is migrated as approved business records. Use the draft catalogue seeder to stage bilingual form information, then review and upload authorized media in the secure administration panel. Do not activate indexing or real submissions until privacy information and the production acceptance checklist are approved.
