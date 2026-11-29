@@ -48,6 +48,10 @@ Route::prefix('admin')->middleware(['auth',\App\Http\Middleware\StaffSession::cl
  Route::get('/catalogue/import',[\App\Http\Controllers\CatalogueImport::class,'index'])->name('admin.catalogue.import');
  Route::post('/catalogue/preview',[\App\Http\Controllers\CatalogueImport::class,'preview'])->name('admin.catalogue.preview');
  Route::post('/catalogue/commit',[\App\Http\Controllers\CatalogueImport::class,'commit'])->name('admin.catalogue.commit');
+ Route::get('/forms/import',[\App\Http\Controllers\CommercialFormImport::class,'index'])->name('admin.forms.import');
+ Route::get('/forms/export',[\App\Http\Controllers\CommercialFormImport::class,'export'])->name('admin.forms.export');
+ Route::post('/forms/preview',[\App\Http\Controllers\CommercialFormImport::class,'preview'])->name('admin.forms.preview');
+ Route::post('/forms/commit',[\App\Http\Controllers\CommercialFormImport::class,'commit'])->name('admin.forms.commit');
  Route::get('/catalogue/export',[\App\Http\Controllers\CatalogueImport::class,'export'])->name('admin.catalogue.export');
  Route::get('/growth',[\App\Http\Controllers\Growth::class,'index'])->name('admin.growth');
  Route::post('/redirects',[\App\Http\Controllers\Growth::class,'save'])->name('admin.redirect.save');
