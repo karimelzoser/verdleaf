@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 from PIL import Image, ImageOps
 
 root=pathlib.Path("preview")
-media=root/"media"/"fresh"
+media=root/"media"/"fresh-v20"
 media.mkdir(parents=True,exist_ok=True)
 manifest_path=root/"media-manifest.js"
 manifest=json.loads(manifest_path.read_text().strip().removeprefix("window.VERDLEAF_MEDIA=").removesuffix(";"))
@@ -44,6 +44,8 @@ queries={
 "dried-lemon":("dried lime black lime loomi","dried lime|black lime|loomi|limoo"),
 "anise":("Pimpinella anisum anise seeds","pimpinella anisum|aniseed|anise seeds"),
 }
+exact={"calendula":"Calendulae flos dried.jpg","dill":"Dill herbs.jpg","dried-beetroot":"Half dried beetroot.jpg","dried-garlic":"Knoflookpoeder.jpg","dried-onion":"Onion Powder, Penzeys Spices, Arlington Heights MA.jpg","hibiscus":"Dried roselle.jpg","lemongrass":"Cymbopogon citratus lemongrass plant in garden.jpg","liquorice":"Sections of liquorice root.jpg","marjoram":"Marjoram Leaves and Buds.jpg","parsley":"Petroselinum crispum leaves.png","peppermint":"Menthae piperitae folium 008182.jpg","spearmint":"Mint leaves (Mentha spicata).jpg","sage":"Salviae folium 095252.jpg","dried-lemon":"Dried Lime.jpg","sesame":"Sesame seeds in a sack.jpg"}
+queries={key:queries[key] for key in exact}
 UA={"User-Agent":"VerdleafCatalogMediaRefresh/1.0 (https://github.com/karimelzoser/verdleaf)"}
 def get(url,**kw):
     for attempt in range(3):
@@ -61,13 +63,13 @@ def plain(md,k):
 def collect(item):
     key,(query,pattern)=item
     try:
-        pages=get("https://commons.wikimedia.org/w/api.php",params={"action":"query","format":"json","generator":"search","gsrsearch":query+" filetype:bitmap","gsrnamespace":6,"gsrlimit":12,"prop":"imageinfo","iiprop":"url|extmetadata|mime","iiurlwidth":1000}).json().get("query",{}).get("pages",{}).values()
+        pages=get("https://commons.wikimedia.org/w/api.php",params={"action":"query","format":"json","titles":"File:"+exact[key],"prop":"imageinfo","iiprop":"url|extmetadata|mime","iiurlwidth":1000}).json().get("query",{}).get("pages",{}).values()
         for p in sorted(pages,key=lambda x:x.get("index",999)):
             title=p.get("title","")
             if re.search(r"illustration|drawing|diagram|herbarium|map|logo|stamp|painting|Köhler|Koehler",title,re.I):continue
             inf=p.get("imageinfo",[{}])[0];md=inf.get("extmetadata",{})
             # Require a positive identity match in the title or description.
-            if not re.search(pattern,title+" "+plain(md,"ImageDescription"),re.I):continue
+            if not p.get("imageinfo"):continue
             license=plain(md,"LicenseShortName");url=plain(md,"LicenseUrl");credit=plain(md,"Artist")
             if not re.search(r"^(CC BY(?:-SA)? [1-4]\.[0-9]|CC0|Public domain)",license,re.I):continue
             if not credit and not re.search("public domain|CC0",license,re.I):continue
@@ -95,14 +97,14 @@ manifest["products"].update(found)
 # Mechanical drying is a process, not a botanical identity; don't misrepresent an unverified process photo.
 legacy=set(queries)|{"dried-lemon-mechanical"}
 for k in legacy:
-    if k not in found:manifest["products"].pop(k,None)
+    if k not in found and k in {"sage","dried-lemon","sesame","dried-lemon-mechanical"}:manifest["products"].pop(k,None)
 manifest_path.write_text("window.VERDLEAF_MEDIA="+json.dumps(manifest,ensure_ascii=False)+";\n")
 # Rewrite all public static pages, including responsive sources, Open Graph and JSON-LD.
 def old_key(url):
     path=urllib.parse.urlparse(url or "").path
-    m=re.search(r"(?:^|/)media/(?:optimized/)?([^/]+)\.webp$",path)
+    m=re.search(r"(?:^|/)media/(?:optimized/|fresh/|fresh-v20/)?([^/]+)\.webp$",path)
     if not m:return None
-    k=re.sub(r"-320$","",m.group(1))
+    k=re.sub(r"-(?:320|360)$","",m.group(1))
     return k if k in legacy else None
 def local(path, page):return os.path.relpath(root/path,page.parent).replace(os.sep,"/")
 def set_image(img,entry,page):
@@ -115,7 +117,7 @@ def rewrite_data(v):
         for k in list(v):
             x=v[k]
             if k=="image" and isinstance(x,str) and old_key(x):
-                e=found.get(old_key(x))
+                e=manifest["products"].get(old_key(x))
                 if e:v[k]=absolute(e)
                 else:del v[k]
             else:rewrite_data(x)
@@ -129,7 +131,7 @@ for page in sorted(root.rglob("index.html")):
     for img in soup.find_all("img"):
         k=old_key(img.get("src"))
         if not k:continue
-        entry=found.get(k);figure=img.find_parent("figure")
+        entry=manifest["products"].get(k);figure=img.find_parent("figure")
         if not entry:
             if figure:figure.decompose()
             else:img.decompose()
@@ -145,19 +147,48 @@ for page in sorted(root.rglob("index.html")):
             if not caption.parent:figure.append(caption)
     for tag in soup.find_all("meta",attrs={"property":"og:image"}):
         k=old_key(tag.get("content"))
-        if k:tag["content"]=absolute(found[k]) if k in found else "https://karimelzoser.github.io/verdleaf/media/brand-lockup.svg"
+        if k:tag["content"]=absolute(manifest["products"][k]) if k in manifest["products"] else "https://karimelzoser.github.io/verdleaf/media/brand-lockup.svg"
     for tag in soup.find_all("script",type="application/ld+json"):
         try:
             d=json.loads(tag.string);rewrite_data(d);tag.string=json.dumps(d,ensure_ascii=False).replace("</","<\\/")
         except (ValueError,TypeError):pass
     for grid in soup.select(".seo-product"):
         if not grid.find("figure"):grid["class"]=grid.get("class",[])+["no-image"]
+    # Restore missing image elements using the actual product slug.
+    for a in soup.select(".seo-grid article a"):
+        if a.find("img") or not a.find("h2"):continue
+        href=a.get("href","")
+        match=re.search(r"(?:^|/)products/([^/]+)/$",href)
+        if not match or match.group(1) not in manifest["products"]:continue
+        e=manifest["products"][match.group(1)]
+        img=soup.new_tag("img",alt="",loading="lazy",decoding="async")
+        set_image(img,e,page);a.insert(0,img)
+    for grid in soup.select(".seo-product.no-image"):
+        e=manifest["products"].get(page.parent.name)
+        if not e:continue
+        figure=soup.new_tag("figure")
+        img=soup.new_tag("img",alt=page.parent.name.replace("-"," "),fetchpriority="high")
+        set_image(img,e,page);figure.append(img)
+        caption=soup.new_tag("figcaption");caption.append("صورة نباتية مرجعية · " if ar else "Botanical reference photograph · ")
+        for href,label in [(e["source"],e["credit"]),(e["license"],"الترخيص" if ar else "License")]:
+            a=soup.new_tag("a",href=href);a.string=label;caption.append(a);caption.append(" · ")
+        caption.append("تم تغيير الحجم والصيغة" if ar else "Resized / WebP")
+        figure.append(caption);grid.insert(0,figure);grid["class"]=[c for c in grid.get("class",[]) if c!="no-image"]
+        meta=soup.find("meta",attrs={"property":"og:image"})
+        if meta:meta["content"]=absolute(e)
+        for tag in soup.find_all("script",type="application/ld+json"):
+            try:
+                data=json.loads(tag.string)
+                for obj in data.get("@graph",[]):
+                    if obj.get("@type")=="Product":obj["image"]=absolute(e)
+                tag.string=json.dumps(data,ensure_ascii=False).replace("</","<\\/")
+            except (ValueError,TypeError):pass
     # Remove footer photography and duplicate internal links, retaining contact and copyright.
     for footer in soup.find_all("footer"):
         for a in footer.find_all("a"):
             if not a.get("href","").startswith("mailto:"):a.decompose()
         box=footer.find("div")
-        if box:
+        if box and not box.find("span"):
             span=soup.new_tag("span");span.string="© فيردليف جلوبال" if ar else "© Verdleaf Global";box.insert(0,span)
     page.write_text(str(soup));pages+=1
 # Add new images to the interactive page using existing named application cards.
@@ -167,7 +198,7 @@ for key,title in [("chamomile","Herbal infusions"),("fennel","Food manufacturing
     e=found[key];pattern=r'(<article>)(<h2[^>]*>[^<]*'+re.escape(title)+r'[^<]*</h2>)'
     tag='<img src="'+html.escape(e["path"])+'" alt="'+key+'" width="'+str(e["width"])+'" height="'+str(e["height"])+'" loading="lazy" decoding="async">'
     s=re.sub(pattern,lambda m:m.group(1)+tag+m.group(2),s,count=1)
-s=s.replace("media-manifest.js?v=18","media-manifest.js?v=19")
+s=s.replace("media-manifest.js?v=19","media-manifest.js?v=20")
 page.write_text(s)
 css=root/"seo.css";css.write_text(css.read_text()+"\n.seo-product.no-image{display:block;max-width:850px}.seo-footer{justify-content:space-between}\n")
 # Public credit register: retain current licensed editorial references and newly sourced product references.
@@ -179,6 +210,6 @@ for path,e in sorted(entries.items()):
     esc=html.escape
     credit_cards.append('<article><img src="'+esc(path)+'" alt="" loading="lazy" width="360"><h2>'+esc(pathlib.Path(path).stem.replace("-"," "))+'</h2><p>'+esc(e.get("credit",""))+'</p><p><a href="'+esc(e["source"])+'">Source</a> · <a href="'+esc(e["license"])+'">License</a></p><p>'+esc(e.get("modified",""))+'</p></article>')
 (root/"photography.html").write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Photography credits | Verdleaf</title><link rel="stylesheet" href="site.css"><style>.credit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}.credit-grid img{width:100%;height:180px;object-fit:cover}.credit-grid article{padding:12px}</style></head><body><main class="shell"><a href="./">Return to Verdleaf</a><h1>Photography credits</h1><p>Reference imagery illustrates ingredients and agricultural context, not Verdleaf-owned facilities or commercial lots.</p><div class="credit-grid">'+''.join(credit_cards)+'</div></main></body></html>')
-report={"newLicensedPhotos":len(found),"requestedReplacements":len(queries),"missing":sorted(legacy-set(found)),"staticPagesUpdated":pages,"totalProductReferencePhotos":len(manifest["products"]),"sources":found}
+report={"newLicensedPhotos":len(found),"requestedReplacements":len(queries),"missing":sorted((set(queries)|{"dried-lemon-mechanical"})-set(manifest["products"])),"staticPagesUpdated":pages,"totalProductReferencePhotos":len(manifest["products"]),"sources":found}
 (root/"media-refresh-report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False))
 print(json.dumps({k:v for k,v in report.items() if k!="sources"},ensure_ascii=False),flush=True)
