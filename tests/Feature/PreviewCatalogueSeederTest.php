@@ -14,6 +14,8 @@ class PreviewCatalogueSeederTest extends TestCase{
   $expected=array_sum(array_map(fn($p)=>count($p['forms']),$data['products']));
   $this->assertSame($expected,Variant::count());
   $this->assertSame($expected,Variant::where('status','draft')->count());
+  $this->assertSame($expected,Variant::whereNotNull('form_ar')->whereNotNull('description_ar')->whereNotNull('specifications_ar')->count());
+  $variant=Variant::firstOrFail();$variant->update(['description_ar'=>'محتوى مخصص']);
   $p=Product::where('slug','chamomile')->firstOrFail();
   $p->update(['status'=>'published','name'=>'Approved custom title','reviewed_at'=>now()]);
   $this->seed(PreviewCatalogueSeeder::class);
@@ -21,5 +23,6 @@ class PreviewCatalogueSeederTest extends TestCase{
   $this->assertSame($expected,Variant::count());
   $this->assertSame('Approved custom title',$p->fresh()->name);
   $this->assertSame('published',$p->fresh()->status);
+  $this->assertSame('محتوى مخصص',$variant->fresh()->description_ar);
  }
 }

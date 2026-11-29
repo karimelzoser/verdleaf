@@ -23,9 +23,16 @@ class PreviewCatalogueSeeder extends Seeder{
     foreach($attributes as $key=>$value)if($p->{$key}===null||$p->{$key}===''||$p->{$key}===[])$updates[$key]=$value;
     if($updates)$p->update($updates);
     foreach($record['forms'] as $form){
-     if($p->variants()->where('form',$form)->exists())continue;
-     $sku='REF-'.strtoupper(Str::slug($record['slug'].'-'.$form));
-     Variant::firstOrCreate(['sku'=>$sku],['product_id'=>$p->id,'form'=>$form,'status'=>'draft']);
+     $variant=$p->variants()->where('form',$form)->first();
+     if(!$variant){
+      $sku='REF-'.strtoupper(Str::slug($record['slug'].'-'.$form));
+      $variant=Variant::firstOrCreate(['sku'=>$sku],['product_id'=>$p->id,'form'=>$form,'status'=>'draft']);
+     }
+     if($variant->product_id!==$p->id||$variant->status!=='draft')continue;
+     $details=$record['variant_details'][$form]??[];
+     $changes=[];
+     foreach($details as $key=>$value)if(in_array($key,['form_ar','description','description_ar','specifications','specifications_ar'],true)&&($variant->$key===null||$variant->$key===''||$variant->$key===[]))$changes[$key]=$value;
+     if($changes)$variant->update($changes);
     }
    }
   });

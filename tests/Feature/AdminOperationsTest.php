@@ -16,8 +16,11 @@ class AdminOperationsTest extends TestCase{
   $this->post('/admin/products/'.$p->id,$payload)->assertSessionHasErrors('approved');
   $this->post('/admin/products/'.$p->id,$payload+['approved'=>1])->assertRedirect();$this->assertSame('published',$p->fresh()->status);
   $this->post('/admin/products/'.$p->id.'/variants',['sku'=>'QA-1','form'=>'Whole'])->assertRedirect();$v=Variant::where('sku','QA-1')->firstOrFail();
-  $this->post('/admin/variants/'.$v->id,['form'=>'Whole','status'=>'published','approved'=>1,'specifications'=>"Grade A\nTest only",'packaging'=>'Synthetic packing'])->assertRedirect();
+  $this->post('/admin/variants/'.$v->id,['form'=>'Whole','status'=>'published','approved'=>1,'specifications'=>"Grade A\nTest only",'packaging'=>'Synthetic packing','form_ar'=>'كامل','description_ar'=>'بيانات اختبار','specifications_ar'=>'مواصفات اختبار','packaging_ar'=>'تعبئة اختبار'])->assertRedirect();
   $this->assertSame('published',$v->fresh()->status);
+  $this->assertSame('كامل',$v->fresh()->form_ar);
+  $this->assertSame(['مواصفات اختبار'],$v->fresh()->specifications_ar);
+  $this->assertSame(['تعبئة اختبار'],$v->fresh()->packaging_ar);
   $crop=['product_id'=>$p->id,'region'=>'Test region','crop_year'=>2026,'month'=>4,'stage'=>'harvest','source_url'=>'https://example.test/calendar','status'=>'published'];
   $this->post('/admin/crop-periods',$crop)->assertSessionHasErrors('approved');$this->post('/admin/crop-periods',$crop+['approved'=>1])->assertRedirect();
   $this->assertDatabaseHas('crop_periods',['product_id'=>$p->id,'status'=>'published']);$this->get('/crop-calendar?year=2026')->assertOk()->assertSee('Test region');

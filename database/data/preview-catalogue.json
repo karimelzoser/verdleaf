@@ -1,5 +1,5 @@
 {
-  "note": "44 public catalogue reference profiles; all forms, identities and descriptions subject to commercial approval.",
+  "note": "Bilingual editorial draft catalogue. Product and form descriptions are procurement guidance, not approved lot specifications. No source links to the replaced website. Approved photos and commercial data require internal verification.",
   "products": [
     {
       "slug": "basil",
@@ -17,14 +17,49 @@
         "Ocimum basilicum",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-001"
+      "reference_code": "VL-001",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "celery",
@@ -41,14 +76,49 @@
         "Apium graveolens",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-002"
+      "reference_code": "VL-002",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "dill",
@@ -65,14 +135,49 @@
         "Anethum graveolens",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-003"
+      "reference_code": "VL-003",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "lemongrass",
@@ -91,14 +196,49 @@
         "Cymbopogon spp.",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-004"
+      "reference_code": "VL-004",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "marjoram",
@@ -116,14 +256,49 @@
         "Origanum majorana",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-005"
+      "reference_code": "VL-005",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "molokhia",
@@ -142,14 +317,49 @@
         "Corchorus olitorius",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-006"
+      "reference_code": "VL-006",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "parsley",
@@ -166,14 +376,49 @@
         "Petroselinum crispum",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-007"
+      "reference_code": "VL-007",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "peppermint",
@@ -192,14 +437,49 @@
         "Mentha × piperita",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-008"
+      "reference_code": "VL-008",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "rosemary",
@@ -218,14 +498,49 @@
         "Salvia rosmarinus",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-009"
+      "reference_code": "VL-009",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "sage",
@@ -244,14 +559,49 @@
         "Salvia officinalis",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-010"
+      "reference_code": "VL-010",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "spearmint",
@@ -270,14 +620,49 @@
         "Mentha spicata",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-011"
+      "reference_code": "VL-011",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "thyme",
@@ -294,14 +679,49 @@
         "Thymus spp.",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-012"
+      "reference_code": "VL-012",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "moringa",
@@ -318,14 +738,49 @@
         "Moringa oleifera",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-013"
+      "reference_code": "VL-013",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "chamomile",
@@ -344,14 +799,49 @@
         "Matricaria chamomilla",
         "Flower heads"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole flowers",
         "TBC",
         "Powder"
       ],
       "reference_part": "Flower heads",
-      "reference_code": "VL-014"
+      "reference_code": "VL-014",
+      "variant_details": {
+        "Whole flowers": {
+          "form_ar": "زهور كاملة",
+          "description": "Intact dried flower heads or petals, according to the ingredient.",
+          "description_ar": "زهور أو رؤوس زهرية مجففة كاملة حسب المنتج.",
+          "specifications": [
+            "Flower integrity, petal proportion, colour and stems."
+          ],
+          "specifications_ar": [
+            "سلامة الزهور ونسبة البتلات واللون والسيقان."
+          ]
+        },
+        "TBC": {
+          "form_ar": "تقطيع لأكياس الشاي",
+          "description": "Controlled smaller particles for infusion bags.",
+          "description_ar": "جزيئات صغيرة متجانسة لأكياس الأعشاب.",
+          "specifications": [
+            "Sieve distribution, dust fraction, infusion colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع المناخل ونسبة الغبار ولون المنقوع والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "calendula",
@@ -370,14 +860,49 @@
         "Calendula officinalis",
         "Flower heads"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole flowers",
         "Cut / TBC",
         "Powder"
       ],
       "reference_part": "Flower heads",
-      "reference_code": "VL-015"
+      "reference_code": "VL-015",
+      "variant_details": {
+        "Whole flowers": {
+          "form_ar": "زهور كاملة",
+          "description": "Intact dried flower heads or petals, according to the ingredient.",
+          "description_ar": "زهور أو رؤوس زهرية مجففة كاملة حسب المنتج.",
+          "specifications": [
+            "Flower integrity, petal proportion, colour and stems."
+          ],
+          "specifications_ar": [
+            "سلامة الزهور ونسبة البتلات واللون والسيقان."
+          ]
+        },
+        "Cut / TBC": {
+          "form_ar": "مقطع / لأكياس الشاي",
+          "description": "Cut botanical material; agree on a sieve range for loose blends or infusion bags.",
+          "description_ar": "مادة نباتية مقطعة، مع تحديد نطاق المناخل للخلطات أو أكياس الأعشاب.",
+          "specifications": [
+            "Particle-size distribution, fines and infusion performance."
+          ],
+          "specifications_ar": [
+            "توزيع حجم الجزيئات والناعم وخصائص المنقوع."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "hibiscus",
@@ -396,7 +921,7 @@
         "Hibiscus sabdariffa",
         "Calyces"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole calyces",
         "Crushed",
@@ -404,7 +929,53 @@
         "Powder"
       ],
       "reference_part": "Calyces",
-      "reference_code": "VL-016"
+      "reference_code": "VL-016",
+      "variant_details": {
+        "Whole calyces": {
+          "form_ar": "كؤوس زهرية كاملة",
+          "description": "Intact dried hibiscus calyces for blends and infusions.",
+          "description_ar": "كؤوس كركديه مجففة كاملة للخلطات والمشروبات.",
+          "specifications": [
+            "Calyx integrity, colour, foreign matter and infusion colour."
+          ],
+          "specifications_ar": [
+            "سلامة الكؤوس واللون والشوائب ولون المنقوع."
+          ]
+        },
+        "Crushed": {
+          "form_ar": "مجروش",
+          "description": "Broken botanical pieces for blending and extraction.",
+          "description_ar": "أجزاء نباتية مجروشة للخلط والاستخلاص.",
+          "specifications": [
+            "Coarse size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع الحجم الخشن والناعم واللون والرائحة."
+          ]
+        },
+        "TBC": {
+          "form_ar": "تقطيع لأكياس الشاي",
+          "description": "Controlled smaller particles for infusion bags.",
+          "description_ar": "جزيئات صغيرة متجانسة لأكياس الأعشاب.",
+          "specifications": [
+            "Sieve distribution, dust fraction, infusion colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع المناخل ونسبة الغبار ولون المنقوع والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "black-seeds-nigella",
@@ -424,13 +995,37 @@
         "Nigella sativa",
         "Seeds"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Seeds",
-      "reference_code": "VL-017"
+      "reference_code": "VL-017",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "caraway",
@@ -448,13 +1043,37 @@
         "Carum carvi",
         "Fruits"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Fruits",
-      "reference_code": "VL-018"
+      "reference_code": "VL-018",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "coriander",
@@ -472,13 +1091,37 @@
         "Coriandrum sativum",
         "Fruits"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Fruits",
-      "reference_code": "VL-019"
+      "reference_code": "VL-019",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "fennel",
@@ -496,13 +1139,37 @@
         "Foeniculum vulgare",
         "Fruits"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Fruits",
-      "reference_code": "VL-020"
+      "reference_code": "VL-020",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "fenugreek",
@@ -519,13 +1186,37 @@
         "Trigonella foenum-graecum",
         "Seeds"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Seeds",
-      "reference_code": "VL-021"
+      "reference_code": "VL-021",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "sesame",
@@ -542,13 +1233,37 @@
         "Sesamum indicum",
         "Seeds"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Seeds",
-      "reference_code": "VL-022"
+      "reference_code": "VL-022",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "anise",
@@ -567,13 +1282,37 @@
         "Pimpinella anisum",
         "Fruits"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Fruits",
-      "reference_code": "VL-023"
+      "reference_code": "VL-023",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "dried-beetroot",
@@ -592,14 +1331,49 @@
         "Beta vulgaris",
         "Root"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / pieces",
         "Flakes / granules",
         "Powder"
       ],
       "reference_part": "Root",
-      "reference_code": "VL-024"
+      "reference_code": "VL-024",
+      "variant_details": {
+        "Whole / pieces": {
+          "form_ar": "كامل / قطع",
+          "description": "Dried intact material or coarse pieces appropriate to the plant part.",
+          "description_ar": "مادة مجففة كاملة أو قطع خشنة حسب الجزء النباتي.",
+          "specifications": [
+            "Piece dimensions, uniformity, colour and foreign material."
+          ],
+          "specifications_ar": [
+            "أبعاد القطع والتجانس واللون والشوائب."
+          ]
+        },
+        "Flakes / granules": {
+          "form_ar": "رقائق / حبيبات",
+          "description": "Dehydrated small flakes or granules for incorporation in formulations.",
+          "description_ar": "رقائق أو حبيبات مجففة للاستخدام في التركيبات.",
+          "specifications": [
+            "Flake or granule size, rehydration, fines and colour."
+          ],
+          "specifications_ar": [
+            "حجم الرقائق أو الحبيبات وإعادة الترطيب والناعم واللون."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "dried-garlic",
@@ -616,14 +1390,49 @@
         "Allium sativum",
         "Bulb"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / pieces",
         "Flakes / granules",
         "Powder"
       ],
       "reference_part": "Bulb",
-      "reference_code": "VL-025"
+      "reference_code": "VL-025",
+      "variant_details": {
+        "Whole / pieces": {
+          "form_ar": "كامل / قطع",
+          "description": "Dried intact material or coarse pieces appropriate to the plant part.",
+          "description_ar": "مادة مجففة كاملة أو قطع خشنة حسب الجزء النباتي.",
+          "specifications": [
+            "Piece dimensions, uniformity, colour and foreign material."
+          ],
+          "specifications_ar": [
+            "أبعاد القطع والتجانس واللون والشوائب."
+          ]
+        },
+        "Flakes / granules": {
+          "form_ar": "رقائق / حبيبات",
+          "description": "Dehydrated small flakes or granules for incorporation in formulations.",
+          "description_ar": "رقائق أو حبيبات مجففة للاستخدام في التركيبات.",
+          "specifications": [
+            "Flake or granule size, rehydration, fines and colour."
+          ],
+          "specifications_ar": [
+            "حجم الرقائق أو الحبيبات وإعادة الترطيب والناعم واللون."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "dried-onion",
@@ -640,14 +1449,49 @@
         "Allium cepa",
         "Bulb"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / pieces",
         "Flakes / granules",
         "Powder"
       ],
       "reference_part": "Bulb",
-      "reference_code": "VL-026"
+      "reference_code": "VL-026",
+      "variant_details": {
+        "Whole / pieces": {
+          "form_ar": "كامل / قطع",
+          "description": "Dried intact material or coarse pieces appropriate to the plant part.",
+          "description_ar": "مادة مجففة كاملة أو قطع خشنة حسب الجزء النباتي.",
+          "specifications": [
+            "Piece dimensions, uniformity, colour and foreign material."
+          ],
+          "specifications_ar": [
+            "أبعاد القطع والتجانس واللون والشوائب."
+          ]
+        },
+        "Flakes / granules": {
+          "form_ar": "رقائق / حبيبات",
+          "description": "Dehydrated small flakes or granules for incorporation in formulations.",
+          "description_ar": "رقائق أو حبيبات مجففة للاستخدام في التركيبات.",
+          "specifications": [
+            "Flake or granule size, rehydration, fines and colour."
+          ],
+          "specifications_ar": [
+            "حجم الرقائق أو الحبيبات وإعادة الترطيب والناعم واللون."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "dried-lemon",
@@ -667,14 +1511,49 @@
         "Citrus spp.",
         "Fruit"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Dried yellow lemon",
         "Dried black lemon",
         "Mechanically dried"
       ],
       "reference_part": "Fruit",
-      "reference_code": "VL-027"
+      "reference_code": "VL-027",
+      "variant_details": {
+        "Dried yellow lemon": {
+          "form_ar": "ليمون أصفر مجفف",
+          "description": "Whole dried citrus with a yellow-to-tan appearance.",
+          "description_ar": "ثمار حمضيات مجففة كاملة بلون أصفر إلى بني فاتح.",
+          "specifications": [
+            "Fruit diameter, skin condition, colour, moisture and aroma."
+          ],
+          "specifications_ar": [
+            "قطر الثمار وحالة القشرة واللون والرطوبة والرائحة."
+          ]
+        },
+        "Dried black lemon": {
+          "form_ar": "ليمون أسود مجفف",
+          "description": "Dark dried citrus used for its distinctive flavor in savory blends.",
+          "description_ar": "حمضيات مجففة داكنة ذات نكهة مميزة للخلطات.",
+          "specifications": [
+            "Fruit diameter, darkness, skin integrity and aroma."
+          ],
+          "specifications_ar": [
+            "قطر الثمار ودرجة اللون الداكن وسلامة القشرة والرائحة."
+          ]
+        },
+        "Mechanically dried": {
+          "form_ar": "مجفف ميكانيكياً",
+          "description": "Citrus prepared by controlled mechanical drying; agree on final form and process requirements.",
+          "description_ar": "حمضيات مجهزة بالتجفيف الميكانيكي مع الاتفاق على الشكل النهائي ومتطلبات العملية.",
+          "specifications": [
+            "Final form, drying conditions, moisture, colour and process documentation."
+          ],
+          "specifications_ar": [
+            "الشكل النهائي وظروف التجفيف والرطوبة واللون ومستندات العملية."
+          ]
+        }
+      }
     },
     {
       "slug": "liquorice",
@@ -694,14 +1573,49 @@
         "Glycyrrhiza spp.",
         "Root"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / pieces",
         "Cut",
         "Powder"
       ],
       "reference_part": "Root",
-      "reference_code": "VL-028"
+      "reference_code": "VL-028",
+      "variant_details": {
+        "Whole / pieces": {
+          "form_ar": "كامل / قطع",
+          "description": "Dried intact material or coarse pieces appropriate to the plant part.",
+          "description_ar": "مادة مجففة كاملة أو قطع خشنة حسب الجزء النباتي.",
+          "specifications": [
+            "Piece dimensions, uniformity, colour and foreign material."
+          ],
+          "specifications_ar": [
+            "أبعاد القطع والتجانس واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "frankincense",
@@ -718,14 +1632,49 @@
         "Boswellia spp.",
         "Resin"
       ],
-      "source_url": "https://verdleaf.com/products/",
+      "source_url": null,
       "forms": [
         "Whole / pieces",
         "Cut",
         "Powder"
       ],
       "reference_part": "Resin",
-      "reference_code": "VL-029"
+      "reference_code": "VL-029",
+      "variant_details": {
+        "Whole / pieces": {
+          "form_ar": "كامل / قطع",
+          "description": "Dried intact material or coarse pieces appropriate to the plant part.",
+          "description_ar": "مادة مجففة كاملة أو قطع خشنة حسب الجزء النباتي.",
+          "specifications": [
+            "Piece dimensions, uniformity, colour and foreign material."
+          ],
+          "specifications_ar": [
+            "أبعاد القطع والتجانس واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "oregano",
@@ -742,14 +1691,49 @@
         "Origanum spp.",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-030"
+      "reference_code": "VL-030",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "echinacea",
@@ -764,14 +1748,49 @@
         "Echinacea spp.",
         "Species and part to confirm"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole flowers",
         "Cut / TBC",
         "Powder"
       ],
       "reference_part": "Species and part to confirm",
-      "reference_code": "VL-031"
+      "reference_code": "VL-031",
+      "variant_details": {
+        "Whole flowers": {
+          "form_ar": "زهور كاملة",
+          "description": "Intact dried flower heads or petals, according to the ingredient.",
+          "description_ar": "زهور أو رؤوس زهرية مجففة كاملة حسب المنتج.",
+          "specifications": [
+            "Flower integrity, petal proportion, colour and stems."
+          ],
+          "specifications_ar": [
+            "سلامة الزهور ونسبة البتلات واللون والسيقان."
+          ]
+        },
+        "Cut / TBC": {
+          "form_ar": "مقطع / لأكياس الشاي",
+          "description": "Cut botanical material; agree on a sieve range for loose blends or infusion bags.",
+          "description_ar": "مادة نباتية مقطعة، مع تحديد نطاق المناخل للخلطات أو أكياس الأعشاب.",
+          "specifications": [
+            "Particle-size distribution, fines and infusion performance."
+          ],
+          "specifications_ar": [
+            "توزيع حجم الجزيئات والناعم وخصائص المنقوع."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "stevia",
@@ -786,14 +1805,49 @@
         "Stevia rebaudiana",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-032"
+      "reference_code": "VL-032",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "coriander-leaves",
@@ -810,14 +1864,49 @@
         "Coriandrum sativum",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-033"
+      "reference_code": "VL-033",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "fennel-leaves",
@@ -834,14 +1923,49 @@
         "Foeniculum vulgare",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-034"
+      "reference_code": "VL-034",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "fenugreek-leaves",
@@ -858,14 +1982,49 @@
         "Trigonella foenum-graecum",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-035"
+      "reference_code": "VL-035",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "lemon-balm",
@@ -882,14 +2041,49 @@
         "Melissa officinalis",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-036"
+      "reference_code": "VL-036",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "bay-leaves",
@@ -906,14 +2100,49 @@
         "Laurus nobilis",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-037"
+      "reference_code": "VL-037",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "savory",
@@ -930,14 +2159,49 @@
         "Satureja spp.",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-038"
+      "reference_code": "VL-038",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "tarragon",
@@ -954,14 +2218,49 @@
         "Artemisia dracunculus",
         "Leaves"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / leaf",
         "Cut",
         "Powder"
       ],
       "reference_part": "Leaves",
-      "reference_code": "VL-039"
+      "reference_code": "VL-039",
+      "variant_details": {
+        "Whole / leaf": {
+          "form_ar": "أوراق كاملة",
+          "description": "Intact dried leaves; retain recognizable leaf structure.",
+          "description_ar": "أوراق مجففة كاملة تحافظ على شكلها.",
+          "specifications": [
+            "Leaf integrity, leaf-to-stem ratio, colour and foreign matter."
+          ],
+          "specifications_ar": [
+            "سلامة الأوراق ونسبة الأوراق إلى السيقان واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "cumin",
@@ -978,13 +2277,37 @@
         "Cuminum cyminum",
         "Fruits"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Fruits",
-      "reference_code": "VL-040"
+      "reference_code": "VL-040",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "ginger",
@@ -1002,14 +2325,49 @@
         "Zingiber officinale",
         "Rhizome"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole / pieces",
         "Cut",
         "Powder"
       ],
       "reference_part": "Rhizome",
-      "reference_code": "VL-041"
+      "reference_code": "VL-041",
+      "variant_details": {
+        "Whole / pieces": {
+          "form_ar": "كامل / قطع",
+          "description": "Dried intact material or coarse pieces appropriate to the plant part.",
+          "description_ar": "مادة مجففة كاملة أو قطع خشنة حسب الجزء النباتي.",
+          "specifications": [
+            "Piece dimensions, uniformity, colour and foreign material."
+          ],
+          "specifications_ar": [
+            "أبعاد القطع والتجانس واللون والشوائب."
+          ]
+        },
+        "Cut": {
+          "form_ar": "مقطع",
+          "description": "Dried material cut to the requested particle size.",
+          "description_ar": "مادة مجففة مقطعة بالحجم المطلوب.",
+          "specifications": [
+            "Cut-size distribution, fines, colour and aroma."
+          ],
+          "specifications_ar": [
+            "توزيع حجم القطع ونسبة الناعم واللون والرائحة."
+          ]
+        },
+        "Powder": {
+          "form_ar": "مسحوق",
+          "description": "Finely milled material for uniform incorporation into blends.",
+          "description_ar": "مادة مطحونة ناعمة لتسهيل دمجها في الخلطات.",
+          "specifications": [
+            "Mesh size, bulk density, colour, flow and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والكثافة الظاهرية واللون والانسيابية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "sunflower",
@@ -1026,13 +2384,37 @@
         "Helianthus annuus",
         "Seeds"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Seeds",
-      "reference_code": "VL-042"
+      "reference_code": "VL-042",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "pumpkin-seeds",
@@ -1049,13 +2431,37 @@
         "Cucurbita spp.",
         "Seeds"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Seeds",
-      "reference_code": "VL-043"
+      "reference_code": "VL-043",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     },
     {
       "slug": "watermelon-seeds",
@@ -1072,13 +2478,37 @@
         "Citrullus lanatus",
         "Seeds"
       ],
-      "source_url": "https://verdleaf.com/wp-content/uploads/2024/09/VerdLeaf-Product-List.pdf",
+      "source_url": null,
       "forms": [
         "Whole seeds",
         "Ground"
       ],
       "reference_part": "Seeds",
-      "reference_code": "VL-044"
+      "reference_code": "VL-044",
+      "variant_details": {
+        "Whole seeds": {
+          "form_ar": "بذور كاملة",
+          "description": "Intact seeds or spice fruits, depending on botanical identity.",
+          "description_ar": "بذور أو ثمار توابل كاملة حسب الهوية النباتية.",
+          "specifications": [
+            "Purity, size, broken seeds, foreign material and aroma."
+          ],
+          "specifications_ar": [
+            "النقاوة والحجم ونسبة الكسر والشوائب والرائحة."
+          ]
+        },
+        "Ground": {
+          "form_ar": "مطحون",
+          "description": "Milled seed or spice material for food formulation.",
+          "description_ar": "بذور أو توابل مطحونة للتصنيع الغذائي.",
+          "specifications": [
+            "Mesh size, aroma retention, bulk density and moisture."
+          ],
+          "specifications_ar": [
+            "درجة الطحن والحفاظ على الرائحة والكثافة الظاهرية والرطوبة."
+          ]
+        }
+      }
     }
   ]
 }
