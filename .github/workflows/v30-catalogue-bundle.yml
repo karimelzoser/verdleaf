@@ -1,0 +1,33 @@
+name: V30 photography and CMS transfer bundle
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v30-catalogue-bundle.py','.github/workflows/v30-catalogue-bundle.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - run: pip install requests beautifulsoup4 pillow
+      - run: python scripts/v30-catalogue-bundle.py
+      - run: node --check preview/catalogue.js
+      - run: python scripts/seo-validate.py preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verdleaf-catalogue-media-bundle
+          path: catalogue-media-bundle/
+      - name: Publish photo updates
+        working-directory: preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || git commit -m "V30 dried ginger and liquorice photos and complete ingredient media transfer"
+          git push origin HEAD:gh-pages
