@@ -7,7 +7,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/basil-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/basil.webp",
+          "width": 600
+        }
+      ]
     },
     "black-seeds-nigella": {
       "path": "media/black-seeds-nigella.webp",
@@ -16,7 +26,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/black-seeds-nigella-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/black-seeds-nigella.webp",
+          "width": 600
+        }
+      ]
     },
     "calendula": {
       "path": "media/calendula.webp",
@@ -25,7 +45,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/calendula-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/calendula.webp",
+          "width": 600
+        }
+      ]
     },
     "caraway": {
       "path": "media/caraway.webp",
@@ -34,7 +64,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/caraway-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/caraway.webp",
+          "width": 600
+        }
+      ]
     },
     "celery": {
       "path": "media/celery.webp",
@@ -43,7 +83,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/celery-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/celery.webp",
+          "width": 600
+        }
+      ]
     },
     "chamomile": {
       "path": "media/chamomile.webp",
@@ -52,7 +102,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/chamomile-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/chamomile.webp",
+          "width": 600
+        }
+      ]
     },
     "coriander": {
       "path": "media/coriander.webp",
@@ -61,7 +121,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/coriander-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/coriander.webp",
+          "width": 600
+        }
+      ]
     },
     "dill": {
       "path": "media/dill.webp",
@@ -70,7 +140,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/dill-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/dill.webp",
+          "width": 600
+        }
+      ]
     },
     "dried-beetroot": {
       "path": "media/dried-beetroot.webp",
@@ -79,7 +159,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/dried-beetroot-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/dried-beetroot.webp",
+          "width": 600
+        }
+      ]
     },
     "dried-garlic": {
       "path": "media/dried-garlic.webp",
@@ -88,7 +178,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/dried-garlic-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/dried-garlic.webp",
+          "width": 600
+        }
+      ]
     },
     "dried-onion": {
       "path": "media/dried-onion.webp",
@@ -97,7 +197,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/dried-onion-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/dried-onion.webp",
+          "width": 600
+        }
+      ]
     },
     "fennel": {
       "path": "media/fennel.webp",
@@ -106,7 +216,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/fennel-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/fennel.webp",
+          "width": 600
+        }
+      ]
     },
     "fenugreek": {
       "path": "media/fenugreek.webp",
@@ -115,7 +235,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/fenugreek-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/fenugreek.webp",
+          "width": 600
+        }
+      ]
     },
     "frankincense": {
       "path": "media/frankincense.webp",
@@ -124,7 +254,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/frankincense-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/frankincense.webp",
+          "width": 600
+        }
+      ]
     },
     "hibiscus": {
       "path": "media/hibiscus.webp",
@@ -133,7 +273,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/hibiscus-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/hibiscus.webp",
+          "width": 600
+        }
+      ]
     },
     "lemongrass": {
       "path": "media/lemongrass.webp",
@@ -142,7 +292,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/lemongrass-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/lemongrass.webp",
+          "width": 600
+        }
+      ]
     },
     "liquorice": {
       "path": "media/liquorice.webp",
@@ -151,7 +311,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/liquorice-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/liquorice.webp",
+          "width": 600
+        }
+      ]
     },
     "marjoram": {
       "path": "media/marjoram.webp",
@@ -160,7 +330,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/marjoram-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/marjoram.webp",
+          "width": 600
+        }
+      ]
     },
     "molokhia": {
       "path": "media/molokhia.webp",
@@ -169,7 +349,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/molokhia-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/molokhia.webp",
+          "width": 600
+        }
+      ]
     },
     "parsley": {
       "path": "media/parsley.webp",
@@ -178,7 +368,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/parsley-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/parsley.webp",
+          "width": 600
+        }
+      ]
     },
     "peppermint": {
       "path": "media/peppermint.webp",
@@ -187,7 +387,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/peppermint-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/peppermint.webp",
+          "width": 600
+        }
+      ]
     },
     "rosemary": {
       "path": "media/rosemary.webp",
@@ -196,7 +406,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/rosemary-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/rosemary.webp",
+          "width": 600
+        }
+      ]
     },
     "sage": {
       "path": "media/sage.webp",
@@ -205,7 +425,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/sage-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/sage.webp",
+          "width": 600
+        }
+      ]
     },
     "sesame": {
       "path": "media/sesame.webp",
@@ -214,7 +444,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/sesame-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/sesame.webp",
+          "width": 600
+        }
+      ]
     },
     "spearmint": {
       "path": "media/spearmint.webp",
@@ -223,7 +463,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/spearmint-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/spearmint.webp",
+          "width": 600
+        }
+      ]
     },
     "thyme": {
       "path": "media/thyme.webp",
@@ -232,7 +482,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/thyme-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/thyme.webp",
+          "width": 600
+        }
+      ]
     },
     "moringa": {
       "path": "media/moringa.webp",
@@ -241,7 +501,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/moringa-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/moringa.webp",
+          "width": 600
+        }
+      ]
     },
     "dried-lemon": {
       "path": "media/dried-lemon.webp",
@@ -250,7 +520,21 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 720,
-      "height": 629
+      "height": 629,
+      "responsive": [
+        {
+          "path": "media/optimized/dried-lemon-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/dried-lemon-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/dried-lemon.webp",
+          "width": 720
+        }
+      ]
     },
     "dried-lemon-mechanical": {
       "path": "media/dried-lemon-mechanical.webp",
@@ -259,7 +543,21 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 720,
-      "height": 1126
+      "height": 1126,
+      "responsive": [
+        {
+          "path": "media/optimized/dried-lemon-mechanical-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/dried-lemon-mechanical-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/dried-lemon-mechanical.webp",
+          "width": 720
+        }
+      ]
     },
     "anise": {
       "path": "media/anise.webp",
@@ -268,7 +566,17 @@
       "license": "Company site asset; reuse subject to owner approval",
       "kind": "website",
       "width": 600,
-      "height": 400
+      "height": 400,
+      "responsive": [
+        {
+          "path": "media/optimized/anise-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/anise.webp",
+          "width": 600
+        }
+      ]
     },
     "tarragon": {
       "path": "media/tarragon.webp",
@@ -277,7 +585,17 @@
       "license": "Public domain",
       "kind": "botanical reference",
       "width": 346,
-      "height": 274
+      "height": 274,
+      "responsive": [
+        {
+          "path": "media/optimized/tarragon-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/tarragon.webp",
+          "width": 346
+        }
+      ]
     },
     "oregano": {
       "path": "media/reference-oregano.webp",
@@ -287,7 +605,21 @@
       "kind": "botanical reference",
       "width": 1100,
       "height": 825,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/oregano-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/oregano-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-oregano.webp",
+          "width": 1100
+        }
+      ]
     },
     "echinacea": {
       "path": "media/reference-echinacea.webp",
@@ -297,7 +629,21 @@
       "kind": "botanical reference",
       "width": 1100,
       "height": 825,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/echinacea-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/echinacea-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-echinacea.webp",
+          "width": 1100
+        }
+      ]
     },
     "stevia": {
       "path": "media/reference-stevia.webp",
@@ -307,7 +653,21 @@
       "kind": "botanical reference",
       "width": 1100,
       "height": 733,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/stevia-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/stevia-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-stevia.webp",
+          "width": 1100
+        }
+      ]
     },
     "coriander-leaves": {
       "path": "media/reference-coriander-leaves.webp",
@@ -317,7 +677,21 @@
       "kind": "botanical reference",
       "width": 1100,
       "height": 825,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/coriander-leaves-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/coriander-leaves-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-coriander-leaves.webp",
+          "width": 1100
+        }
+      ]
     },
     "fennel-leaves": {
       "path": "media/reference-fennel-leaves.webp",
@@ -327,7 +701,21 @@
       "kind": "botanical reference",
       "width": 1100,
       "height": 616,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/fennel-leaves-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/fennel-leaves-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-fennel-leaves.webp",
+          "width": 1100
+        }
+      ]
     },
     "fenugreek-leaves": {
       "path": "media/reference-fenugreek-leaves.webp",
@@ -337,7 +725,21 @@
       "kind": "botanical reference",
       "width": 1100,
       "height": 619,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/fenugreek-leaves-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/fenugreek-leaves-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-fenugreek-leaves.webp",
+          "width": 1100
+        }
+      ]
     },
     "lemon-balm": {
       "path": "media/reference-lemon-balm.webp",
@@ -347,7 +749,21 @@
       "kind": "botanical reference",
       "width": 1100,
       "height": 825,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/lemon-balm-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/lemon-balm-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-lemon-balm.webp",
+          "width": 1100
+        }
+      ]
     },
     "bay-leaves": {
       "path": "media/reference-bay-leaves.webp",
@@ -357,7 +773,21 @@
       "kind": "botanical reference",
       "width": 1100,
       "height": 801,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/bay-leaves-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/bay-leaves-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-bay-leaves.webp",
+          "width": 1100
+        }
+      ]
     },
     "savory": {
       "path": "media/reference-savory.webp",
@@ -367,7 +797,21 @@
       "kind": "botanical reference",
       "width": 1026,
       "height": 900,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/savory-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/savory-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-savory.webp",
+          "width": 1026
+        }
+      ]
     },
     "cumin": {
       "path": "media/reference-cumin.webp",
@@ -377,7 +821,21 @@
       "kind": "botanical reference",
       "width": 900,
       "height": 900,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/cumin-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/cumin-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-cumin.webp",
+          "width": 900
+        }
+      ]
     },
     "ginger": {
       "path": "media/reference-ginger.webp",
@@ -387,7 +845,21 @@
       "kind": "botanical reference",
       "width": 1100,
       "height": 617,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/ginger-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/ginger-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-ginger.webp",
+          "width": 1100
+        }
+      ]
     },
     "sunflower": {
       "path": "media/reference-sunflower.webp",
@@ -397,7 +869,21 @@
       "kind": "botanical reference",
       "width": 1065,
       "height": 900,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/sunflower-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/sunflower-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-sunflower.webp",
+          "width": 1065
+        }
+      ]
     },
     "pumpkin-seeds": {
       "path": "media/reference-pumpkin-seeds.webp",
@@ -407,7 +893,21 @@
       "kind": "botanical reference",
       "width": 650,
       "height": 900,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/pumpkin-seeds-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/pumpkin-seeds-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-pumpkin-seeds.webp",
+          "width": 650
+        }
+      ]
     },
     "watermelon-seeds": {
       "path": "media/reference-watermelon-seeds.webp",
@@ -417,7 +917,21 @@
       "kind": "botanical reference",
       "width": 675,
       "height": 900,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "responsive": [
+        {
+          "path": "media/optimized/watermelon-seeds-320.webp",
+          "width": 320
+        },
+        {
+          "path": "media/optimized/watermelon-seeds-640.webp",
+          "width": 640
+        },
+        {
+          "path": "media/reference-watermelon-seeds.webp",
+          "width": 675
+        }
+      ]
     }
   },
   "photos": {
@@ -429,7 +943,8 @@
       "kind": "regional reference",
       "width": 1900,
       "height": 1425,
-      "modified": "Resized and converted to WebP; no compositional manipulation."
+      "modified": "Resized and converted to WebP; no compositional manipulation.",
+      "mobilePath": "media/optimized/hero-mobile.webp"
     },
     "editorial": {
       "path": "media/reference-field.webp",
