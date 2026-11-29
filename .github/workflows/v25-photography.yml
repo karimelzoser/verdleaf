@@ -1,0 +1,34 @@
+name: V25 commercial photography and RTL verification
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v25-photography.py','.github/workflows/v25-photography.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - run: pip install requests beautifulsoup4 pillow
+      - run: python scripts/v25-photography.py
+      - run: node --check preview/site.js && node --check preview/living.js && node --check preview/motion.js && node --check preview/catalogue.js
+      - name: Browser verification
+        run: |
+          npm install --no-save playwright
+          npx playwright install chromium --with-deps
+          python -m http.server 8765 --directory preview >/tmp/verdleaf-server.log 2>&1 &
+          node scripts/v25-rtl-test.mjs
+      - name: Publish
+        working-directory: preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || git commit -m "V25 exact-form photos and removal of schematic illustrations"
+          git push origin HEAD:gh-pages
