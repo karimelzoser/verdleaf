@@ -1,0 +1,2017 @@
+{
+  "sourceCatalogue": "V32",
+  "searched": 90,
+  "manualDownloads": 10,
+  "rows": [
+    {
+      "product": "Basil",
+      "key": "basil",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Basil dried whole leaves",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/98983159@N00/2516258656",
+          "credit": "Lachlan Hardy",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Spaghetti Bolognese",
+          "url": "https://live.staticflickr.com/2210/2516258656_918d95b3a1_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/28510393@N07/3946929356",
+          "credit": "EraPhernalia Vintage . . . [''playin' hook-y''] ;o",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Dinner tonight: pasta salad on baby spinach leaves with spicy falafel patties",
+          "url": "https://live.staticflickr.com/2499/3946929356_a71a71b6fb.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Basil%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Basil%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Basil",
+      "key": "basil",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Basil powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/9020344@N02/5697759851",
+          "credit": "andrusdevelopment",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Slow Cooker Stuffed Peppers",
+          "url": "https://live.staticflickr.com/3241/5697759851_f9f60ef14c_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/14052355@N04/2530861144",
+          "credit": "docbaty",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Bacon & mushroom pasta",
+          "url": "https://live.staticflickr.com/2329/2530861144_495dd53c5f_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/10219195@N06/2320411819",
+          "credit": "infowidget",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Savory Zucchini and Cheese Madelines",
+          "url": "https://live.staticflickr.com/3033/2320411819_9068b93b6a_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Basil%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Basil%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Celery",
+      "key": "celery",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Celery dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Celery%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Celery%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Celery",
+      "key": "celery",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Celery dried chopped cut",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/58003213@N00/2727090946",
+          "credit": "Key West Wedding Photography",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Key West Pot Pie",
+          "url": "https://live.staticflickr.com/3027/2727090946_52461a9dfa_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/58541536@N00/6875104434",
+          "credit": "Erik Anestad",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Garlicky Shrimp and Black-Eyed Peas",
+          "url": "https://live.staticflickr.com/7129/6875104434_4d2b868e41_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/62248962@N00/308081422",
+          "credit": "jarrodlombardo",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Dark Matter Dressing",
+          "url": "https://live.staticflickr.com/104/308081422_aed21b61c5_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Celery%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Celery%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Celery",
+      "key": "celery",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Celery powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/12052457@N06/8018085309",
+          "credit": "E Vön Zita",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Pre-Stir. Kale, Carrot, Cucumber, Celery, Beet, Lemon, Green Apple and Ginger Juice with Ground Flax, Chia Seed and Tumeric. #juicing #juice #vegan #veganlife #cleaneating #foodstagram #health #healthyeating #flaxseed #chiaseed #tumeric #kale #greenapples",
+          "url": "https://live.staticflickr.com/8311/8018085309_e94f47f491.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/25128194@N02/5106650006",
+          "credit": "Vegan Feast Catering",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Kreme of Broccoli Soup",
+          "url": "https://live.staticflickr.com/4083/5106650006_33448bba36_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/35903175@N02/3571283215",
+          "credit": "Scott Teresi",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Curried Waldorf salad",
+          "url": "https://live.staticflickr.com/3390/3571283215_02af350a8a_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Celery%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Celery%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dill",
+      "key": "dill",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Dill dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dill%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dill%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dill",
+      "key": "dill",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Dill dried chopped cut",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dill%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dill%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dill",
+      "key": "dill",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Dill powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/58990192@N03/5998258795",
+          "credit": "time_anchor",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "food_meals_sandwiches_egg_salad_1",
+          "url": "https://live.staticflickr.com/6015/5998258795_a55dc57a4b_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/58990192@N03/6031084738",
+          "credit": "time_anchor",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "food_meals_sandwiches_egg_salad_2",
+          "url": "https://live.staticflickr.com/6147/6031084738_50d911f94c_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dill%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dill%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Lemongrass",
+      "key": "lemongrass",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Lemongrass dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Lemongrass%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Lemongrass%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Lemongrass",
+      "key": "lemongrass",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Lemongrass dried chopped cut",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/36571486@N00/4569622055",
+          "credit": "smange",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Thai Duck Salad",
+          "url": "https://live.staticflickr.com/3451/4569622055_4e8f543e71_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Lemongrass%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Lemongrass%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Lemongrass",
+      "key": "lemongrass",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Lemongrass powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/10559879@N00/4422322856",
+          "credit": "avlxyz",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Khao Soi",
+          "url": "https://live.staticflickr.com/4029/4422322856_41420ee3a0_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/10559879@N00/4421558147",
+          "credit": "avlxyz",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Khao Soi toppings",
+          "url": "https://live.staticflickr.com/4028/4421558147_0d435c1d08_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/10559879@N00/4421557507",
+          "credit": "avlxyz",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Khao Soi - close-up",
+          "url": "https://live.staticflickr.com/4048/4421557507_8acebf1842_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Lemongrass%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Lemongrass%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Marjoram",
+      "key": "marjoram",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Marjoram dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Marjoram%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Marjoram%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Marjoram",
+      "key": "marjoram",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Marjoram dried chopped cut",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/60109376@N00/15843474327",
+          "credit": "rikkis_refuge",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "THREE SISTERS SAVORY COBBLER",
+          "url": "https://live.staticflickr.com/7478/15843474327_db7d686f94_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Marjoram%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Marjoram%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Marjoram",
+      "key": "marjoram",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Marjoram powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/60109376@N00/15843474327",
+          "credit": "rikkis_refuge",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "THREE SISTERS SAVORY COBBLER",
+          "url": "https://live.staticflickr.com/7478/15843474327_db7d686f94_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/67975030@N00/8071297719",
+          "credit": "Bernt Rostad",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Lunch at Nürnberger Altstadthof",
+          "url": "https://live.staticflickr.com/8458/8071297719_116bdf9265_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Marjoram%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Marjoram%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Molokhia",
+      "key": "molokhia",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "molokhia Corchorus olitorius dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=molokhia%20Corchorus%20olitorius%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=molokhia%20Corchorus%20olitorius%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Molokhia",
+      "key": "molokhia",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "molokhia Corchorus olitorius dried chopped cut",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=molokhia%20Corchorus%20olitorius%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=molokhia%20Corchorus%20olitorius%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Molokhia",
+      "key": "molokhia",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "molokhia Corchorus olitorius powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=molokhia%20Corchorus%20olitorius%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=molokhia%20Corchorus%20olitorius%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Parsley",
+      "key": "parsley",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Parsley dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Parsley%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Parsley%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Parsley",
+      "key": "parsley",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Parsley powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/25128194@N02/3661759138",
+          "credit": "Vegan Feast Catering",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Tomato Scones",
+          "url": "https://live.staticflickr.com/3298/3661759138_8b22ed6afb_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/7352088@N08/826988381",
+          "credit": "rexipe",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Kofta or Meatballs",
+          "url": "https://live.staticflickr.com/1044/826988381_2d3e7fba1e.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/92968967@N00/14381947033",
+          "credit": "xinem",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Xine's fabulous purple potato soup",
+          "url": "https://live.staticflickr.com/2919/14381947033_ac0df3d3e6.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Parsley%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Parsley%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Peppermint",
+      "key": "peppermint",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Peppermint dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Peppermint%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Peppermint%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Peppermint",
+      "key": "peppermint",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Peppermint powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/25977089@N00/15818807378",
+          "credit": "goblinbox_(queen_of_ad_hoc_bento)",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Peppermint Mocha",
+          "url": "https://live.staticflickr.com/7468/15818807378_e3d5652b37_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Peppermint%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Peppermint%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Rosemary",
+      "key": "rosemary",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Rosemary dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Rosemary%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Rosemary%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Rosemary",
+      "key": "rosemary",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Rosemary dried chopped cut",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/60109376@N00/15843474327",
+          "credit": "rikkis_refuge",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "THREE SISTERS SAVORY COBBLER",
+          "url": "https://live.staticflickr.com/7478/15843474327_db7d686f94_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Rosemary%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Rosemary%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Rosemary",
+      "key": "rosemary",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Rosemary powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/51564099@N02/4742292295",
+          "credit": "Farmers Restaurant Group",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Popcorn of the day",
+          "url": "https://live.staticflickr.com/4096/4742292295_ffd56ae48a_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/60109376@N00/15843474327",
+          "credit": "rikkis_refuge",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "THREE SISTERS SAVORY COBBLER",
+          "url": "https://live.staticflickr.com/7478/15843474327_db7d686f94_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/41523983@N08/23215015284",
+          "credit": "Following Hadrian",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Dulcia Piperata (Peppered Honey Cake), Apicius, De Re Coquinaria 7,11,4",
+          "url": "https://live.staticflickr.com/5632/23215015284_8fb50e7180_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Rosemary%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Rosemary%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Sage",
+      "key": "sage",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Sage powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/39804614253@N01/16344975355",
+          "credit": "dollen",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Sage and butter. The stories we'll tell.",
+          "url": "https://live.staticflickr.com/7511/16344975355_c314639a75.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/60109376@N00/15843474327",
+          "credit": "rikkis_refuge",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "THREE SISTERS SAVORY COBBLER",
+          "url": "https://live.staticflickr.com/7478/15843474327_db7d686f94_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/48602965@N03/5563959217",
+          "credit": "brighterdaygang",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Chili Turquie à la Épicée Sloppy Joe Decantation",
+          "url": "https://live.staticflickr.com/5104/5563959217_7361bc3d31_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Sage%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Sage%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Spearmint",
+      "key": "spearmint",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Spearmint dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Spearmint%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Spearmint%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Spearmint",
+      "key": "spearmint",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Spearmint dried chopped cut",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/25128194@N02/4711207338",
+          "credit": "Vegan Feast Catering",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Pink Peppercorn with Mint Stewed Fig on White Chocolate Mousse and Cookie",
+          "url": "https://live.staticflickr.com/4010/4711207338_03c119cb07_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Spearmint%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Spearmint%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Spearmint",
+      "key": "spearmint",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Spearmint powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Spearmint%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Spearmint%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Thyme",
+      "key": "thyme",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Thyme dried chopped cut",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/58003213@N00/2727090946",
+          "credit": "Key West Wedding Photography",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Key West Pot Pie",
+          "url": "https://live.staticflickr.com/3027/2727090946_52461a9dfa_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/58541536@N00/6875104434",
+          "credit": "Erik Anestad",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Garlicky Shrimp and Black-Eyed Peas",
+          "url": "https://live.staticflickr.com/7129/6875104434_4d2b868e41_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/25128194@N02/3661759138",
+          "credit": "Vegan Feast Catering",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Tomato Scones",
+          "url": "https://live.staticflickr.com/3298/3661759138_8b22ed6afb_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Thyme%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Thyme%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Thyme",
+      "key": "thyme",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Thyme powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/25128194@N02/3661759138",
+          "credit": "Vegan Feast Catering",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Tomato Scones",
+          "url": "https://live.staticflickr.com/3298/3661759138_8b22ed6afb_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/60109376@N00/15843474327",
+          "credit": "rikkis_refuge",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "THREE SISTERS SAVORY COBBLER",
+          "url": "https://live.staticflickr.com/7478/15843474327_db7d686f94_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/22251370@N02/6681780537",
+          "credit": "marc kjerland",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Zombie seitan arm",
+          "url": "https://live.staticflickr.com/7016/6681780537_ec6f1c6e16_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Thyme%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Thyme%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Moringa",
+      "key": "moringa",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Moringa dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Moringa%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Moringa%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Moringa",
+      "key": "moringa",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Moringa dried chopped cut",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Moringa%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Moringa%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Chamomile",
+      "key": "chamomile",
+      "form": "Whole flowers",
+      "name": "Whole flowers",
+      "query": "Chamomile dried whole flower heads",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Chamomile%20dried%20whole%20flower%20heads",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Chamomile%20dried%20whole%20flower%20heads&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Chamomile",
+      "key": "chamomile",
+      "form": "TBC",
+      "name": "Tea-bag cut",
+      "query": "Chamomile dried tea bag cut",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Chamomile%20dried%20tea%20bag%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Chamomile%20dried%20tea%20bag%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Chamomile",
+      "key": "chamomile",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Chamomile powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Chamomile%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Chamomile%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Calendula",
+      "key": "calendula",
+      "form": "Whole flowers",
+      "name": "Whole flowers",
+      "query": "Calendula dried whole flower heads",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Calendula%20dried%20whole%20flower%20heads",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Calendula%20dried%20whole%20flower%20heads&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Calendula",
+      "key": "calendula",
+      "form": "Cut / TBC",
+      "name": "Cut / tea-bag cut",
+      "query": "Calendula dried tea cut petals",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Calendula%20dried%20tea%20cut%20petals",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Calendula%20dried%20tea%20cut%20petals&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Calendula",
+      "key": "calendula",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Calendula powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Calendula%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Calendula%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Hibiscus",
+      "key": "hibiscus",
+      "form": "Crushed",
+      "name": "Crushed",
+      "query": "Hibiscus dried crushed calyces",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Hibiscus%20dried%20crushed%20calyces",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Hibiscus%20dried%20crushed%20calyces&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Hibiscus",
+      "key": "hibiscus",
+      "form": "TBC",
+      "name": "Tea-bag cut",
+      "query": "Hibiscus dried tea bag cut",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Hibiscus%20dried%20tea%20bag%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Hibiscus%20dried%20tea%20bag%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Hibiscus",
+      "key": "hibiscus",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Hibiscus powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/64636759@N07/12606186104",
+          "credit": "thedabblist",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Hibiscus Beetroot Blush",
+          "url": "https://live.staticflickr.com/7458/12606186104_c1c0139939_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Hibiscus%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Hibiscus%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Black seeds (Nigella)",
+      "key": "black-seeds-nigella",
+      "form": "Ground",
+      "name": "Ground",
+      "query": "Nigella sativa black seed ground seed powder",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Nigella%20sativa%20black%20seed%20ground%20seed%20powder",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Nigella%20sativa%20black%20seed%20ground%20seed%20powder&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Caraway",
+      "key": "caraway",
+      "form": "Ground",
+      "name": "Ground",
+      "query": "Caraway ground seed powder",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/70522326@N00/2203956526",
+          "credit": "rovingI",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Goan prawn curry",
+          "url": "https://live.staticflickr.com/2135/2203956526_96f9c5079b_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Caraway%20ground%20seed%20powder",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Caraway%20ground%20seed%20powder&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Fennel",
+      "key": "fennel",
+      "form": "Ground",
+      "name": "Ground",
+      "query": "Fennel ground seed powder",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/10559879@N00/4355747340",
+          "credit": "avlxyz",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "加料五香粉 Spices Powder - Kedai Ubat Poh Sin Tong Chinese Druggists- back",
+          "url": "https://live.staticflickr.com/2735/4355747340_d5a6b17937_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/10559879@N00/4355746982",
+          "credit": "avlxyz",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "加料五香粉 Spices Powder - Kedai Ubat Poh Sin Tong Chinese Druggists- back",
+          "url": "https://live.staticflickr.com/4029/4355746982_ac62e9e3e7_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=103551176",
+          "credit": "Anantha Shayana",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "title": "Yougaadi Special Holige Obbattu of Karnataka 1",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Yougaadi_Special_Holige_Obbattu_of_Karnataka_1.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Fennel%20ground%20seed%20powder",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Fennel%20ground%20seed%20powder&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Fenugreek",
+      "key": "fenugreek",
+      "form": "Ground",
+      "name": "Ground",
+      "query": "Fenugreek ground seed powder",
+      "candidates": [
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=56634631",
+          "credit": "Subhashish Panigrahi",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "title": "Ou Khota or Ou Khata",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Ou_Khota_or_Ou_Khata.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Fenugreek%20ground%20seed%20powder",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Fenugreek%20ground%20seed%20powder&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Sesame",
+      "key": "sesame",
+      "form": "Ground",
+      "name": "Ground",
+      "query": "Sesame ground seed powder",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/49503205198@N01/3335735763",
+          "credit": "kteague",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Raw ingredients",
+          "url": "https://live.staticflickr.com/3410/3335735763_ef706f1218_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=40631589",
+          "credit": "Rohitvalecha",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0",
+          "title": "File:Podi Idli - Mini Idli dipped in Podi.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Podi_Idli_-_Mini_Idli_dipped_in_Podi.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203269054",
+          "credit": "DineshGowd",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "title": "Simple Brinjal Gravy",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Simple_Brinjal_Gravy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Sesame%20ground%20seed%20powder",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Sesame%20ground%20seed%20powder&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Anise",
+      "key": "anise",
+      "form": "Ground",
+      "name": "Ground",
+      "query": "Anise ground seed powder",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/10559879@N00/4355747340",
+          "credit": "avlxyz",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "加料五香粉 Spices Powder - Kedai Ubat Poh Sin Tong Chinese Druggists- back",
+          "url": "https://live.staticflickr.com/2735/4355747340_d5a6b17937_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/10559879@N00/4355746982",
+          "credit": "avlxyz",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "加料五香粉 Spices Powder - Kedai Ubat Poh Sin Tong Chinese Druggists- back",
+          "url": "https://live.staticflickr.com/4029/4355746982_ac62e9e3e7_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/25128194@N02/3942970341",
+          "credit": "Vegan Feast Catering",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Strawberry Pizzelles",
+          "url": "https://live.staticflickr.com/2669/3942970341_befab74f28_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Anise%20ground%20seed%20powder",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Anise%20ground%20seed%20powder&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried beetroot",
+      "key": "dried-beetroot",
+      "form": "Whole / pieces",
+      "name": "Whole / pieces",
+      "query": "Dried beetroot dehydrated pieces",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dried%20beetroot%20dehydrated%20pieces",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dried%20beetroot%20dehydrated%20pieces&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried beetroot",
+      "key": "dried-beetroot",
+      "form": "Flakes / granules",
+      "name": "Flakes / granules",
+      "query": "Dried beetroot dehydrated flakes granules",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dried%20beetroot%20dehydrated%20flakes%20granules",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dried%20beetroot%20dehydrated%20flakes%20granules&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried beetroot",
+      "key": "dried-beetroot",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Dried beetroot powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dried%20beetroot%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dried%20beetroot%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried garlic",
+      "key": "dried-garlic",
+      "form": "Whole / pieces",
+      "name": "Whole / pieces",
+      "query": "Dried garlic dehydrated pieces",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dried%20garlic%20dehydrated%20pieces",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dried%20garlic%20dehydrated%20pieces&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried garlic",
+      "key": "dried-garlic",
+      "form": "Flakes / granules",
+      "name": "Flakes / granules",
+      "query": "Dried garlic dehydrated flakes granules",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dried%20garlic%20dehydrated%20flakes%20granules",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dried%20garlic%20dehydrated%20flakes%20granules&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried garlic",
+      "key": "dried-garlic",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Dried garlic powder ground",
+      "candidates": [
+        {
+          "path": "photo-review/v34/dried-garlic-1d53d4aa7d86ff1.webp",
+          "source": "https://commons.wikimedia.org/wiki/File:Garlic_Powder%2C_Penzeys_Spices%2C_Arlington_Heights_MA.jpg",
+          "credit": "John Phelan",
+          "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "width": 1000,
+          "height": 750,
+          "kind": "candidate",
+          "modified": "Resized and converted to WebP.",
+          "searchProvider": "manual Commons research"
+        },
+        {
+          "source": "https://www.flickr.com/photos/60109376@N00/15843474327",
+          "credit": "rikkis_refuge",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "THREE SISTERS SAVORY COBBLER",
+          "url": "https://live.staticflickr.com/7478/15843474327_db7d686f94_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/55768440@N00/5304563113",
+          "credit": "TheGirlsNY",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Terlingua Chili",
+          "url": "https://live.staticflickr.com/5082/5304563113_5c27da81f5_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/85936780@N00/1558050327",
+          "credit": "pelican",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Hamburg stake",
+          "url": "https://live.staticflickr.com/2272/1558050327_bf2992e51c_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dried%20garlic%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dried%20garlic%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried onion",
+      "key": "dried-onion",
+      "form": "Whole / pieces",
+      "name": "Whole / pieces",
+      "query": "Dried onion dehydrated pieces",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dried%20onion%20dehydrated%20pieces",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dried%20onion%20dehydrated%20pieces&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried onion",
+      "key": "dried-onion",
+      "form": "Flakes / granules",
+      "name": "Flakes / granules",
+      "query": "Dried onion dehydrated flakes granules",
+      "candidates": [
+        {
+          "path": "photo-review/v34/dried-onion-2a12827df259fcf.webp",
+          "source": "https://commons.wikimedia.org/wiki/File:Dried_onion_08.jpg",
+          "credit": "MaiDenzel",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "width": 750,
+          "height": 1000,
+          "kind": "candidate",
+          "modified": "Resized and converted to WebP.",
+          "searchProvider": "manual Commons research"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Dried%20onion%20dehydrated%20flakes%20granules",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Dried%20onion%20dehydrated%20flakes%20granules&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried lemon",
+      "key": "dried-lemon",
+      "form": "Dried yellow lemon",
+      "name": "Dried yellow lemon",
+      "query": "dried lime loomi yellow dried lime",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=dried%20lime%20loomi%20yellow%20dried%20lime",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=dried%20lime%20loomi%20yellow%20dried%20lime&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Dried lemon",
+      "key": "dried-lemon",
+      "form": "Mechanically dried",
+      "name": "Mechanically dried",
+      "query": "dried lime loomi hot air mechanically dried lemon",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=dried%20lime%20loomi%20hot%20air%20mechanically%20dried%20lemon",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=dried%20lime%20loomi%20hot%20air%20mechanically%20dried%20lemon&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Liquorice",
+      "key": "liquorice",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Liquorice powder ground",
+      "candidates": [
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=103576737",
+          "credit": "Gems Keerthiga",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "title": "Sukkumalli Coffee or Dry Ginger Coffee",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Sukkumalli_Coffee_or_Dry_Ginger_Coffee.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Liquorice%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Liquorice%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Frankincense",
+      "key": "frankincense",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "frankincense resin dried chopped cut",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=frankincense%20resin%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=frankincense%20resin%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Frankincense",
+      "key": "frankincense",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "frankincense resin powder ground",
+      "candidates": [
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=190367666",
+          "credit": "Mashoodmj",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "title": "Ararrabi (West African Frankincense powder)",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ararrabi_%28West_African_Frankincense_powder%29.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=frankincense%20resin%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=frankincense%20resin%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Oregano",
+      "key": "oregano",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Oregano dried whole leaves",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/9020344@N02/5597919917",
+          "credit": "andrusdevelopment",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Peruvian Garlic-Lime Chicken",
+          "url": "https://live.staticflickr.com/5141/5597919917_ac09020e08_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Oregano%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Oregano%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Oregano",
+      "key": "oregano",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Oregano powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/25128194@N02/3661759138",
+          "credit": "Vegan Feast Catering",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Tomato Scones",
+          "url": "https://live.staticflickr.com/3298/3661759138_8b22ed6afb_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/14052355@N04/2530861144",
+          "credit": "docbaty",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Bacon & mushroom pasta",
+          "url": "https://live.staticflickr.com/2329/2530861144_495dd53c5f_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Oregano%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Oregano%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Echinacea",
+      "key": "echinacea",
+      "form": "Whole flowers",
+      "name": "Whole flowers",
+      "query": "Echinacea dried whole flower heads",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Echinacea%20dried%20whole%20flower%20heads",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Echinacea%20dried%20whole%20flower%20heads&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Echinacea",
+      "key": "echinacea",
+      "form": "Cut / TBC",
+      "name": "Cut / tea-bag cut",
+      "query": "Echinacea dried tea cut petals",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Echinacea%20dried%20tea%20cut%20petals",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Echinacea%20dried%20tea%20cut%20petals&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Echinacea",
+      "key": "echinacea",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Echinacea powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Echinacea%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Echinacea%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Stevia",
+      "key": "stevia",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Stevia dried chopped cut",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Stevia%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Stevia%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Stevia",
+      "key": "stevia",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Stevia powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/60109376@N00/16671647801",
+          "credit": "rikkis_refuge",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Vegan No-Bake Strawberry Pie",
+          "url": "https://live.staticflickr.com/8637/16671647801_bebf1b284b_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Stevia%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Stevia%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Coriander leaves",
+      "key": "coriander-leaves",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Coriander leaves dried whole leaves",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/38559542@N02/5194453610",
+          "credit": "La.Catholique",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "8 - Common Spices",
+          "url": "https://live.staticflickr.com/4132/5194453610_c60ef8705e_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/91083986@N00/6802894502",
+          "credit": "Zak Greant",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Spices, seasoning, herbs and vegetables",
+          "url": "https://live.staticflickr.com/7192/6802894502_890a868d6e_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=27939374",
+          "credit": "Zak Greant from Vancouver, Canada",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Spices, seasonings, herbs and vegetables",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Spices%2C_seasonings%2C_herbs_and_vegetables.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Coriander%20leaves%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Coriander%20leaves%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Coriander leaves",
+      "key": "coriander-leaves",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Coriander leaves dried chopped cut",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/36571486@N00/4569622055",
+          "credit": "smange",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Thai Duck Salad",
+          "url": "https://live.staticflickr.com/3451/4569622055_4e8f543e71_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/41523983@N08/23825118696",
+          "credit": "Following Hadrian",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Cucurbitas more Alexandrino (Alexandrine Squash), Apicius, De Re Coquinaria 3,4,3",
+          "url": "https://live.staticflickr.com/624/23825118696_03a46845d7_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=40877560",
+          "credit": "Sushmita Das",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "title": "File:Maacher Jhaal.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Maacher_Jhaal.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Coriander%20leaves%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Coriander%20leaves%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Coriander leaves",
+      "key": "coriander-leaves",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Coriander leaves powder ground",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/10559879@N00/4421557507",
+          "credit": "avlxyz",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Khao Soi - close-up",
+          "url": "https://live.staticflickr.com/4048/4421557507_8acebf1842_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/10559879@N00/4422322856",
+          "credit": "avlxyz",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Khao Soi",
+          "url": "https://live.staticflickr.com/4029/4422322856_41420ee3a0_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/37103729@N02/12870205414",
+          "credit": "Doug Beckers",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Curried asparagus and kaffir lime soup",
+          "url": "https://live.staticflickr.com/2860/12870205414_2190ff23f7_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Coriander%20leaves%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Coriander%20leaves%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Fennel leaves",
+      "key": "fennel-leaves",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Fennel leaves dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Fennel%20leaves%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Fennel%20leaves%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Fennel leaves",
+      "key": "fennel-leaves",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Fennel leaves dried chopped cut",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Fennel%20leaves%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Fennel%20leaves%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Fennel leaves",
+      "key": "fennel-leaves",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Fennel leaves powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Fennel%20leaves%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Fennel%20leaves%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Fenugreek leaves",
+      "key": "fenugreek-leaves",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Fenugreek leaves dried whole leaves",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/9020344@N02/6942046190",
+          "credit": "andrusdevelopment",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Tandoori Chicken",
+          "url": "https://live.staticflickr.com/7042/6942046190_be6a8a11f9_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/70522326@N00/490198749",
+          "credit": "rovingI",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Chicken Curry",
+          "url": "https://live.staticflickr.com/218/490198749_37470ad022_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/91083986@N00/6802894502",
+          "credit": "Zak Greant",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Spices, seasoning, herbs and vegetables",
+          "url": "https://live.staticflickr.com/7192/6802894502_890a868d6e_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Fenugreek%20leaves%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Fenugreek%20leaves%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Fenugreek leaves",
+      "key": "fenugreek-leaves",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Fenugreek leaves dried chopped cut",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/70522326@N00/1517531815",
+          "credit": "rovingI",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Palak Paneer (Pureed Spinach with cottage cheese)",
+          "url": "https://live.staticflickr.com/2188/1517531815_d2551acc04_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/70522326@N00/490198749",
+          "credit": "rovingI",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Chicken Curry",
+          "url": "https://live.staticflickr.com/218/490198749_37470ad022_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=87475030",
+          "credit": "rovingI",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Chicken Curry (490198749)",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Chicken_Curry_%28490198749%29.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Fenugreek%20leaves%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Fenugreek%20leaves%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Fenugreek leaves",
+      "key": "fenugreek-leaves",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Fenugreek leaves powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Fenugreek%20leaves%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Fenugreek%20leaves%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Lemon balm",
+      "key": "lemon-balm",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Lemon balm dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Lemon%20balm%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Lemon%20balm%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Lemon balm",
+      "key": "lemon-balm",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Lemon balm powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Lemon%20balm%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Lemon%20balm%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Bay leaves",
+      "key": "bay-leaves",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Bay leaves dried chopped cut",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/70522326@N00/490198749",
+          "credit": "rovingI",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Chicken Curry",
+          "url": "https://live.staticflickr.com/218/490198749_37470ad022_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/58541536@N00/6875104434",
+          "credit": "Erik Anestad",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Garlicky Shrimp and Black-Eyed Peas",
+          "url": "https://live.staticflickr.com/7129/6875104434_4d2b868e41_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=87475030",
+          "credit": "rovingI",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Chicken Curry (490198749)",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Chicken_Curry_%28490198749%29.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Bay%20leaves%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Bay%20leaves%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Bay leaves",
+      "key": "bay-leaves",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Bay leaves powder ground",
+      "candidates": [
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=68490231",
+          "credit": "Subhashish Panigrahi",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "title": "Potala alu rasa",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Potala_alu_rasa.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=68490234",
+          "credit": "Subhashish Panigrahi",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "title": "Potala alu rasa",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Potala_alu_rasa.png",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://commons.wikimedia.org/w/index.php?curid=68490232",
+          "credit": "Subhashish Panigrahi",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "title": "Potala alu rasa1",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Potala_alu_rasa1.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Bay%20leaves%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Bay%20leaves%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Savory",
+      "key": "savory",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "summer savory Satureja dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=summer%20savory%20Satureja%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=summer%20savory%20Satureja%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Savory",
+      "key": "savory",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "summer savory Satureja dried chopped cut",
+      "candidates": [
+        {
+          "path": "photo-review/v34/savory-ec6a350c35274a1.webp",
+          "source": "https://commons.wikimedia.org/wiki/File:Bohnenkraut_%28Saturea%29_getrocknetes_Gew%C3%BCrzkraut.-Josef_Schlaghecken.jpg",
+          "credit": "Josef Schlaghecken",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "width": 1000,
+          "height": 877,
+          "kind": "candidate",
+          "modified": "Resized and converted to WebP.",
+          "searchProvider": "manual Commons research"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=summer%20savory%20Satureja%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=summer%20savory%20Satureja%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Savory",
+      "key": "savory",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "summer savory Satureja powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=summer%20savory%20Satureja%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=summer%20savory%20Satureja%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Tarragon",
+      "key": "tarragon",
+      "form": "Whole / leaf",
+      "name": "Whole leaves",
+      "query": "Tarragon dried whole leaves",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Tarragon%20dried%20whole%20leaves",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Tarragon%20dried%20whole%20leaves&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Tarragon",
+      "key": "tarragon",
+      "form": "Cut",
+      "name": "Cut",
+      "query": "Tarragon dried chopped cut",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Tarragon%20dried%20chopped%20cut",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Tarragon%20dried%20chopped%20cut&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Tarragon",
+      "key": "tarragon",
+      "form": "Powder",
+      "name": "Powder",
+      "query": "Tarragon powder ground",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Tarragon%20powder%20ground",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Tarragon%20powder%20ground&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Cumin",
+      "key": "cumin",
+      "form": "Whole seeds",
+      "name": "Whole seeds",
+      "query": "Cumin whole dry seeds",
+      "candidates": [
+        {
+          "path": "photo-review/v34/cumin-c44b1710b09073f.webp",
+          "source": "https://commons.wikimedia.org/wiki/File:Dry-cumin-seeds.jpg",
+          "credit": "Humbads",
+          "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "width": 810,
+          "height": 705,
+          "kind": "candidate",
+          "modified": "Resized and converted to WebP.",
+          "searchProvider": "manual Commons research"
+        },
+        {
+          "source": "https://www.flickr.com/photos/70522326@N00/1453447361",
+          "credit": "rovingI",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Chicken Curry",
+          "url": "https://live.staticflickr.com/1421/1453447361_03b08ebc5c_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/70522326@N00/1248298366",
+          "credit": "rovingI",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Tarka dal",
+          "url": "https://live.staticflickr.com/1003/1248298366_851dcdc627_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        },
+        {
+          "source": "https://www.flickr.com/photos/91083986@N00/6802894502",
+          "credit": "Zak Greant",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "title": "Spices, seasoning, herbs and vegetables",
+          "url": "https://live.staticflickr.com/7192/6802894502_890a868d6e_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Cumin%20whole%20dry%20seeds",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Cumin%20whole%20dry%20seeds&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Sunflower seeds",
+      "key": "sunflower",
+      "form": "Ground",
+      "name": "Ground",
+      "query": "Sunflower seeds ground seed powder",
+      "candidates": [
+        {
+          "source": "https://www.flickr.com/photos/43671133974@N01/81075271",
+          "credit": "Sam Felder",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "title": "Another Indian Feast",
+          "url": "https://live.staticflickr.com/42/81075271_3f01838f6a_b.jpg",
+          "kind": "candidate",
+          "searchProvider": "Openverse"
+        }
+      ],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Sunflower%20seeds%20ground%20seed%20powder",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Sunflower%20seeds%20ground%20seed%20powder&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Pumpkin seeds",
+      "key": "pumpkin-seeds",
+      "form": "Ground",
+      "name": "Ground",
+      "query": "Pumpkin seeds ground seed powder",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Pumpkin%20seeds%20ground%20seed%20powder",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Pumpkin%20seeds%20ground%20seed%20powder&title=Special:MediaSearch&type=image"
+      }
+    },
+    {
+      "product": "Watermelon seeds",
+      "key": "watermelon-seeds",
+      "form": "Ground",
+      "name": "Ground",
+      "query": "Watermelon seeds ground seed powder",
+      "candidates": [],
+      "errors": [],
+      "searchLinks": {
+        "openverse": "https://openverse.org/search/image?q=Watermelon%20seeds%20ground%20seed%20powder",
+        "commons": "https://commons.wikimedia.org/w/index.php?search=Watermelon%20seeds%20ground%20seed%20powder&title=Special:MediaSearch&type=image"
+      }
+    }
+  ]
+}
