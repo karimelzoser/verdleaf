@@ -23,3 +23,5 @@ html.booting body{overflow:auto!important}.brand-loader{display:none!important}.
 @media(max-width:820px){.living-hero .living-photo{will-change:auto}.living-hero .living-atmosphere{mix-blend-mode:normal;opacity:.45}}
 
 html.booting .scroll-progress{height:3px;background:#97b76d;animation:initial-progress .5s ease-out both;z-index:1000}@keyframes initial-progress{from{opacity:1;transform:scaleX(.2)}to{opacity:0;transform:scaleX(1)}}
+
+#heroImage:not([style]){background-image:url('media/reference-flowers-field.webp')}@media(max-width:820px){#heroImage:not([style]){background-image:url('media/optimized/hero-mobile.webp')}}
