@@ -1,16 +1,14 @@
 {
   "products": 44,
   "forms": 122,
-  "photographs": 21,
-  "illustrationsRemaining": 101,
-  "remaining": [
+  "formPhotographs": 29,
+  "newlyImported": 9,
+  "ingredientPhotoFallbacks": 93,
+  "illustrationsPublished": 0,
+  "missingExactFormPhotographs": [
     {
       "product": "Basil",
       "form": "Whole leaves"
-    },
-    {
-      "product": "Basil",
-      "form": "Cut"
     },
     {
       "product": "Basil",
@@ -79,10 +77,6 @@
     {
       "product": "Parsley",
       "form": "Whole leaves"
-    },
-    {
-      "product": "Parsley",
-      "form": "Cut"
     },
     {
       "product": "Parsley",
@@ -98,10 +92,6 @@
     },
     {
       "product": "Rosemary",
-      "form": "Whole leaves"
-    },
-    {
-      "product": "Rosemary",
       "form": "Cut"
     },
     {
@@ -151,14 +141,6 @@
     {
       "product": "Moringa",
       "form": "Cut"
-    },
-    {
-      "product": "Moringa",
-      "form": "Powder"
-    },
-    {
-      "product": "Chamomile",
-      "form": "Whole flowers"
     },
     {
       "product": "Chamomile",
@@ -195,18 +177,6 @@
     {
       "product": "Caraway",
       "form": "Ground"
-    },
-    {
-      "product": "Coriander",
-      "form": "Whole seeds"
-    },
-    {
-      "product": "Coriander",
-      "form": "Ground"
-    },
-    {
-      "product": "Fennel",
-      "form": "Whole seeds"
     },
     {
       "product": "Fennel",
@@ -330,6 +300,10 @@
     },
     {
       "product": "Fennel leaves",
+      "form": "Cut"
+    },
+    {
+      "product": "Fennel leaves",
       "form": "Powder"
     },
     {
@@ -387,10 +361,6 @@
     {
       "product": "Tarragon",
       "form": "Powder"
-    },
-    {
-      "product": "Cumin",
-      "form": "Ground"
     },
     {
       "product": "Ginger",
