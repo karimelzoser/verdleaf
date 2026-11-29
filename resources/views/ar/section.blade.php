@@ -21,7 +21,7 @@
             @if($e->document && (!$e->document->expires_at || !$e->document->expires_at->lt(today())))
                 <p><a href="{{route('documents.download',$e->document)}}">تحميل المستند (PDF)</a></p>
             @endif
-            @if($e->source_url)
+            @if($e->source_url && !preg_match('~^https?://(?:www\\.)?verdleaf\\.com(?:/|$)~i',$e->source_url))
                 <a href="{{$e->source_url}}">المصدر أو المستند</a>
             @endif
         </article>
