@@ -22,6 +22,7 @@ class PlatformTest extends TestCase {
   foreach(['/','/products','/atlas','/ingredient-finder','/products/chamomile','/inside-verdleaf','/crop-calendar','/certifications','/exhibitions','/visits','/buyer-desk','/sitemap.xml','/robots.txt','/login'] as $url)$this->get($url)->assertOk();
   $this->get('/products?q=chamomile')->assertSee('Chamomile');$this->get('/ingredient-finder?application=Tea%20%26%20infusions')->assertSee('Chamomile');$this->get('/products?q=nonexistent')->assertDontSee('Chamomile');
  }
+ public function test_approved_homepage_sections_are_bilingual_and_drafts_hidden():void{config(['verdleaf.preview'=>false]);ContentEntry::create(['type'=>'homepage_section','slug'=>'custom','title'=>'Our special section','body'=>'Approved content','title_ar'=>'قسم مخصص','body_ar'=>'نص معتمد','status'=>'published','metadata'=>['sort_order'=>10]]);ContentEntry::create(['type'=>'homepage_section','slug'=>'draft-custom','title'=>'Private draft','body'=>'Draft content','status'=>'draft']);$this->get('/')->assertOk()->assertSee('Our special section')->assertDontSee('Private draft');$this->get('/ar')->assertOk()->assertSee('قسم مخصص');}
  public function test_buyer_request_and_privacy_gate():void{
   [$p,$v]=$this->sample();config(['verdleaf.preview'=>true]);
   $this->post('/buyer-desk/items',['variant_id'=>$v->id])->assertRedirect('/buyer-desk');$this->get('/buyer-desk')->assertOk();

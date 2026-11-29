@@ -24,7 +24,7 @@ class PublicSite {
  'contact'=>['Start a conversation','Tell the export team what your business needs.','contact'],
  'privacy'=>['Privacy information','Review the approved data handling information before submitting a request.','privacy'],
  ];
- public function home(){return view('home',['hero'=>ContentEntry::visible()->where('type','hero')->with(['media','video'])->latest('updated_at')->latest('id')->first(),'featured'=>Product::visible()->whereIn('slug',['chamomile','hibiscus','fennel'])->get(),'news'=>ContentEntry::visible()->with('media')->whereIn('type',['article','event','visit'])->latest('event_date')->take(3)->get()]);}
+ public function home(){return view('home',['hero'=>ContentEntry::visible()->where('type','hero')->with(['media','video'])->latest('updated_at')->latest('id')->first(),'homepageSections'=>ContentEntry::visible()->where('type','homepage_section')->with(['media','video','document'])->get()->sortBy(fn($e)=>(int)($e->metadata['sort_order']??100)),'featured'=>Product::visible()->whereIn('slug',['chamomile','hibiscus','fennel'])->get(),'news'=>ContentEntry::visible()->with('media')->whereIn('type',['article','event','visit'])->latest('event_date')->take(3)->get()]);}
  public function catalogue(Request $r,$mode='catalogue'){
   $q=trim(mb_substr((string)$r->query('q',''),0,100));$category=trim(mb_substr((string)$r->query('category',''),0,100));$form=trim(mb_substr((string)$r->query('form',''),0,100));$application=trim(mb_substr((string)$r->query('application',''),0,100));
   $builder=Product::visible()->with(['variants'=>fn($v)=>$v->visible()]);

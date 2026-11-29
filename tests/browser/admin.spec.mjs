@@ -20,13 +20,13 @@ test('staff MFA and dashboard on an isolated synthetic database',async({page},te
  for(const [label,slug] of modules){
   const menu=page.locator('.admin-menu-toggle');if(await menu.isVisible()&&await menu.getAttribute('aria-expanded')!=='true')await menu.click();
   const response=await Promise.all([page.waitForNavigation({waitUntil:'domcontentloaded'}),page.locator('#adminNav').getByRole('link',{name:label,exact:true}).click()]);
-  expect(response[0]?.status()).toBe(200);
+  expect(response[0]?.status(),'Module '+label+' '+response[0]?.url()).toBe(200);
   await expect(page.locator('#main')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)).toBeTruthy();
   await page.screenshot({path:'visual-evidence/'+testInfo.project.name+'-admin-'+slug+'.png',fullPage:true,animations:'disabled'});
  }
 
- for(const [tab,label] of [['hero','Homepage hero'],['certificate','Certificates'],['event','Exhibitions'],['visit','Business visits'],['pages','Pages and articles']]){const response=await page.goto('/admin/operations?tab='+tab);expect(response?.status()).toBe(200);await expect(page.getByRole('heading',{name:label,exact:true})).toBeVisible();await expect(page.getByText('Add new content',{exact:true})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)).toBeTruthy();}
+ for(const [tab,label] of [['hero','Homepage hero'],['homepage_section','Homepage sections'],['certificate','Certificates'],['event','Exhibitions'],['visit','Business visits'],['pages','Pages and articles']]){const response=await page.goto('/admin/operations?tab='+tab);expect(response?.status()).toBe(200);await expect(page.getByRole('heading',{name:label,exact:true})).toBeVisible();await expect(page.getByText('Add new content',{exact:true})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)).toBeTruthy();}
  await page.goto('/admin/security');
  await expect(page.getByRole('heading',{name:'Security & access'})).toBeVisible();
  await page.screenshot({path:'visual-evidence/'+testInfo.project.name+'-admin-security.png',fullPage:true,animations:'disabled'});
