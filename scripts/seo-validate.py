@@ -81,13 +81,15 @@ if args.production_output:
  newbase=args.approved_domain
  for p in pages:
   path=out/p['path']/'index.html';html=path.read_text().replace(base,newbase)
-  html=re.sub(r'<meta name="robots" content="noindex,follow">','<meta name="robots" content="index,follow,max-image-preview:large">',html,count=1)
+  soup=BeautifulSoup(html,'html.parser')
+  robots=soup.select_one('meta[name=robots]')
+  assert robots and 'noindex' in robots.get('content',''),p['path']
+  robots['content']='index,follow,max-image-preview:large'
   if not p['path']:
-   soup=BeautifulSoup(html,'html.parser')
    for a in soup.select('a[href]'):
     if a['href'].startswith(('admin-demo.html','review.html')):a.decompose()
-   html=str(soup)
-  path.write_text(html)
+  path.write_text(str(soup))
+  assert 'noindex' not in BeautifulSoup(path.read_text(),'html.parser').select_one('meta[name=robots]')['content'],p['path']
  # The isolated public candidate must not expose the synthetic admin or its data.
  js=out/'site.js';script=js.read_text().replace("const demoMode=new URLSearchParams(location.search).get('demo')==='1';","const demoMode=false;");js.write_text(script)
  assert not (out/'admin-demo.html').exists() and not (out/'approval').exists()

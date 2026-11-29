@@ -2,7 +2,7 @@ name: V15 final acceptance and isolated production SEO lab
 on:
   push:
     branches: [main]
-    paths: ['scripts/v15-audit.mjs','scripts/v15-performance.mjs','.github/workflows/v15-final.yml']
+    paths: ['scripts/seo-validate.py','scripts/v15-audit.mjs','scripts/v15-performance.mjs','.github/workflows/v15-final.yml']
   workflow_dispatch:
 permissions:
   contents: read
