@@ -1,8 +1,8 @@
 {
   "products": 44,
   "forms": 122,
-  "formPhotographs": 37,
-  "ingredientPhotoFallbacks": 85,
+  "formPhotographs": 39,
+  "ingredientPhotoFallbacks": 83,
   "illustrationsPublished": 0,
   "missingExactFormPhotographs": [
     {
@@ -219,10 +219,6 @@
     },
     {
       "product": "Liquorice",
-      "form": "Cut"
-    },
-    {
-      "product": "Liquorice",
       "form": "Powder"
     },
     {
@@ -328,10 +324,6 @@
     {
       "product": "Tarragon",
       "form": "Powder"
-    },
-    {
-      "product": "Ginger",
-      "form": "Cut"
     },
     {
       "product": "Sunflower seeds",
