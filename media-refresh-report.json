@@ -1,25 +1,311 @@
 {
-  "newLicensedPhotos": 0,
+  "newLicensedPhotos": 15,
   "requestedReplacements": 15,
   "missing": [
-    "calendula",
-    "dill",
-    "dried-beetroot",
-    "dried-garlic",
-    "dried-lemon",
-    "dried-lemon-mechanical",
-    "dried-onion",
-    "hibiscus",
-    "lemongrass",
-    "liquorice",
-    "marjoram",
-    "parsley",
-    "peppermint",
-    "sage",
-    "sesame",
-    "spearmint"
+    "dried-lemon-mechanical"
   ],
   "staticPagesUpdated": 119,
-  "totalProductReferencePhotos": 29,
-  "sources": {}
+  "totalProductReferencePhotos": 44,
+  "sources": {
+    "calendula": {
+      "path": "media/fresh-v21/calendula.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Calendulae_flos_dried.jpg",
+      "credit": "Rillke",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 359,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/calendula-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/calendula.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "dill": {
+      "path": "media/fresh-v21/dill.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dill_herbs.jpg",
+      "credit": "SA, The Green Ark Bostanie",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 563,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/dill-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/dill.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "dried-beetroot": {
+      "path": "media/fresh-v21/dried-beetroot.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Half_dried_beetroot.jpg",
+      "credit": "Rukkyah",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 467,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/dried-beetroot-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/dried-beetroot.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "dried-garlic": {
+      "path": "media/fresh-v21/dried-garlic.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Knoflookpoeder.jpg",
+      "credit": "Ibu",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "kind": "botanical reference",
+      "width": 480,
+      "height": 640,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/dried-garlic-360.webp",
+          "width": 270
+        },
+        {
+          "path": "media/fresh-v21/dried-garlic.webp",
+          "width": 480
+        }
+      ]
+    },
+    "dried-onion": {
+      "path": "media/fresh-v21/dried-onion.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Onion_Powder%2C_Penzeys_Spices%2C_Arlington_Heights_MA.jpg",
+      "credit": "John Phelan",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 750,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/dried-onion-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/dried-onion.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "hibiscus": {
+      "path": "media/fresh-v21/hibiscus.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dried_roselle.jpg",
+      "credit": "Fumikas Sagisavas",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 1000,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/hibiscus-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/hibiscus.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "lemongrass": {
+      "path": "media/fresh-v21/lemongrass.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cymbopogon_citratus_lemongrass_plant_in_garden.jpg",
+      "credit": "Undeka 11",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 750,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/lemongrass-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/lemongrass.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "liquorice": {
+      "path": "media/fresh-v21/liquorice.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sections_of_liquorice_root.jpg",
+      "credit": "Salil Kumar Mukherjee",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 740,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/liquorice-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/liquorice.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "marjoram": {
+      "path": "media/fresh-v21/marjoram.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Marjoram_Leaves_and_Buds.jpg",
+      "credit": "Misterneedlemouse",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 1000,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/marjoram-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/marjoram.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "parsley": {
+      "path": "media/fresh-v21/parsley.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Petroselinum_crispum_002.JPG",
+      "credit": "H. Zell",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 750,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/parsley-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/parsley.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "peppermint": {
+      "path": "media/fresh-v21/peppermint.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Menthae_piperitae_folium_008182.jpg",
+      "credit": "Rillke",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 750,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/peppermint-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/peppermint.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "spearmint": {
+      "path": "media/fresh-v21/spearmint.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mint_leaves_%28Mentha_spicata%29.jpg",
+      "credit": "Commonists",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 765,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/spearmint-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/spearmint.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "sage": {
+      "path": "media/fresh-v21/sage.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Salviae_folium_095252.jpg",
+      "credit": "Rillke",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 750,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/sage-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/sage.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "dried-lemon": {
+      "path": "media/fresh-v21/dried-lemon.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dried_Lime.jpg",
+      "credit": "Mervat Salman",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "botanical reference",
+      "width": 1000,
+      "height": 750,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/dried-lemon-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/dried-lemon.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "sesame": {
+      "path": "media/fresh-v21/sesame.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sesame_seeds_closeup.jpg",
+      "credit": "국립국어원",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+      "kind": "botanical reference",
+      "width": 579,
+      "height": 487,
+      "modified": "Resized and converted to WebP.",
+      "responsive": [
+        {
+          "path": "media/fresh-v21/sesame-360.webp",
+          "width": 360
+        },
+        {
+          "path": "media/fresh-v21/sesame.webp",
+          "width": 579
+        }
+      ]
+    }
+  }
 }
