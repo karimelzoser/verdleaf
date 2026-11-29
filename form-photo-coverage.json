@@ -1,9 +1,8 @@
 {
   "products": 44,
   "forms": 122,
-  "formPhotographs": 29,
-  "newlyImported": 9,
-  "ingredientPhotoFallbacks": 93,
+  "formPhotographs": 35,
+  "ingredientPhotoFallbacks": 87,
   "illustrationsPublished": 0,
   "missingExactFormPhotographs": [
     {
@@ -84,7 +83,7 @@
     },
     {
       "product": "Peppermint",
-      "form": "Cut"
+      "form": "Whole leaves"
     },
     {
       "product": "Peppermint",
@@ -104,10 +103,6 @@
     },
     {
       "product": "Sage",
-      "form": "Cut"
-    },
-    {
-      "product": "Sage",
       "form": "Powder"
     },
     {
@@ -121,10 +116,6 @@
     {
       "product": "Spearmint",
       "form": "Powder"
-    },
-    {
-      "product": "Thyme",
-      "form": "Whole leaves"
     },
     {
       "product": "Thyme",
@@ -228,10 +219,6 @@
     },
     {
       "product": "Dried lemon",
-      "form": "Dried black lemon"
-    },
-    {
-      "product": "Dried lemon",
       "form": "Mechanically dried"
     },
     {
@@ -253,10 +240,6 @@
     {
       "product": "Oregano",
       "form": "Whole leaves"
-    },
-    {
-      "product": "Oregano",
-      "form": "Cut"
     },
     {
       "product": "Oregano",
@@ -308,10 +291,6 @@
     },
     {
       "product": "Fenugreek leaves",
-      "form": "Whole leaves"
-    },
-    {
-      "product": "Fenugreek leaves",
       "form": "Cut"
     },
     {
@@ -321,10 +300,6 @@
     {
       "product": "Lemon balm",
       "form": "Whole leaves"
-    },
-    {
-      "product": "Lemon balm",
-      "form": "Cut"
     },
     {
       "product": "Lemon balm",
