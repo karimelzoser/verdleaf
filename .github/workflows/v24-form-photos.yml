@@ -1,0 +1,29 @@
+name: V24 commercial-form photography
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v24-form-photos.py','.github/workflows/v24-form-photos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - run: pip install requests beautifulsoup4 pillow
+      - run: python scripts/v24-form-photos.py
+      - run: node --check preview/site.js && node --check preview/catalogue.js
+      - name: Publish photographs and coverage report
+        working-directory: preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || git commit -m "V24 replace commercial form illustrations with matching licensed photographs"
+          git push origin HEAD:gh-pages
