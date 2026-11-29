@@ -15,16 +15,19 @@ test('staff MFA and dashboard on an isolated synthetic database',async({page},te
  await expect(page.getByRole('heading',{name:'Operations overview'})).toBeVisible();
  fs.mkdirSync('visual-evidence',{recursive:true});
  await page.screenshot({path:'visual-evidence/'+testInfo.project.name+'-admin-dashboard.png',fullPage:true,animations:'disabled'});
- const modules=[['Catalogue & content','operations'],['Media library','media'],['Documents','documents'],['Catalogue migration','catalogue-import'],['Content health','seo'],['SEO & redirects','growth'],['Security & access','security']];
+ test.setTimeout(90000);
+ const modules=[['Website management','operations'],['Media library','media'],['Documents','documents'],['Catalogue migration','catalogue-import'],['Content health','seo'],['SEO & redirects','growth'],['Security & access','security']];
  for(const [label,slug] of modules){
   const menu=page.locator('.admin-menu-toggle');if(await menu.isVisible()&&await menu.getAttribute('aria-expanded')!=='true')await menu.click();
-  const response=await Promise.all([page.waitForNavigation({waitUntil:'domcontentloaded'}),page.getByRole('link',{name:label,exact:true}).click()]);
+  const response=await Promise.all([page.waitForNavigation({waitUntil:'domcontentloaded'}),page.locator('#adminNav').getByRole('link',{name:label,exact:true}).click()]);
   expect(response[0]?.status()).toBe(200);
   await expect(page.locator('#main')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)).toBeTruthy();
   await page.screenshot({path:'visual-evidence/'+testInfo.project.name+'-admin-'+slug+'.png',fullPage:true,animations:'disabled'});
  }
 
+ for(const [tab,label] of [['hero','Homepage hero'],['certificate','Certificates'],['event','Exhibitions'],['visit','Business visits'],['pages','Pages and articles']]){const response=await page.goto('/admin/operations?tab='+tab);expect(response?.status()).toBe(200);await expect(page.getByRole('heading',{name:label,exact:true})).toBeVisible();await expect(page.getByText('Add new content',{exact:true})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2)).toBeTruthy();}
+ await page.goto('/admin/security');
  await expect(page.getByRole('heading',{name:'Security & access'})).toBeVisible();
  await page.screenshot({path:'visual-evidence/'+testInfo.project.name+'-admin-security.png',fullPage:true,animations:'disabled'});
  if(await page.locator('.admin-menu-toggle').isVisible()&&await page.locator('.admin-menu-toggle').getAttribute('aria-expanded')!=='true')await page.locator('.admin-menu-toggle').click();await page.getByRole('button',{name:'Sign out'}).click();await page.goto('/admin');await expect(page).toHaveURL(/\/login$/);
