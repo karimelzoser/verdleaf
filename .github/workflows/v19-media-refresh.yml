@@ -1,0 +1,34 @@
+name: V19 licensed media refresh
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v19-media-refresh.py','.github/workflows/v19-media-refresh.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - run: pip install requests beautifulsoup4 pillow
+      - run: python scripts/v19-media-refresh.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verdleaf-v19-media-evidence
+          path: |
+            preview/media/fresh/
+            preview/media-refresh-report.json
+      - name: Publish refreshed preview
+        working-directory: preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || git commit -m "V19 refresh licensed botanical photos and all standalone public pages"
+          git push origin HEAD:gh-pages
