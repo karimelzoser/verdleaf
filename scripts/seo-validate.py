@@ -77,17 +77,25 @@ if args.production_output:
  if not args.approve_indexing or args.approved_domain!=m['productionBase']:raise SystemExit('Explicit approval and exact production base required')
  out=args.production_output.resolve()
  if out==root or out.is_relative_to(root) or root.is_relative_to(out) or out.exists():raise SystemExit('Choose a new separate output directory')
- shutil.copytree(root,out,ignore=shutil.ignore_patterns('.git','.github'))
+ shutil.copytree(root,out,ignore=shutil.ignore_patterns('.git','.github','admin-demo.*','review.html','approval','V*-REVIEW.md','V*-ACCEPTANCE.md','SEO-READINESS.md'))
  newbase=args.approved_domain
  for p in pages:
   path=out/p['path']/'index.html';html=path.read_text().replace(base,newbase)
   html=re.sub(r'<meta name="robots" content="noindex,follow">','<meta name="robots" content="index,follow,max-image-preview:large">',html,count=1)
+  if not p['path']:
+   soup=BeautifulSoup(html,'html.parser')
+   for a in soup.select('a[href]'):
+    if a['href'].startswith(('admin-demo.html','review.html')):a.decompose()
+   html=str(soup)
   path.write_text(html)
- # Keep review tools non-indexable and omit from sitemap. Never upload this candidate automatically.
+ # The isolated public candidate must not expose the synthetic admin or its data.
+ js=out/'site.js';script=js.read_text().replace("const demoMode=new URLSearchParams(location.search).get('demo')==='1';","const demoMode=false;");js.write_text(script)
+ assert not (out/'admin-demo.html').exists() and not (out/'approval').exists()
+ # Never upload this candidate automatically.
  ns='http://www.sitemaps.org/schemas/sitemap/0.9';ET.register_namespace('',ns)
  xml=ET.Element('{'+ns+'}urlset')
  for p in pages:ET.SubElement(ET.SubElement(xml,'{'+ns+'}url'),'{'+ns+'}loc').text=newbase+p['path']
  ET.ElementTree(xml).write(out/'sitemap.xml',encoding='utf-8',xml_declaration=True)
  (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+newbase+'sitemap.xml\n')
- m['indexing']='approved candidate';m['canonicalBase']=newbase;(out/'seo-manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2))
+ m['indexing']='isolated test candidate; not client approved';m['canonicalBase']=newbase;(out/'seo-manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2))
  print('Production candidate generated in separate directory; nothing deployed or submitted.')
