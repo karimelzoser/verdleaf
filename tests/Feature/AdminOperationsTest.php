@@ -38,6 +38,14 @@ class AdminOperationsTest extends TestCase{
   $this->post('/admin/variants/'.$v->id,['form'=>'Whole','status'=>'published','approved'=>1])->assertSessionHasErrors('status');
   $this->assertSame('draft',$p->fresh()->status);$this->assertSame('draft',$v->fresh()->status);
  }
+ public function test_form_photo_upload_attaches_only_to_target_and_preserves_draft_status():void{
+  Storage::fake('local');$this->actingAs($this->admin());$p=Product::create(['slug'=>'qa-photo','name'=>'Synthetic photo','category'=>'Herbs','status'=>'draft']);
+  $v=$p->variants()->create(['sku'=>'PHOTO-1','form'=>'Whole','status'=>'draft']);$other=$p->variants()->create(['sku'=>'PHOTO-2','form'=>'Cut','status'=>'draft']);
+  $image=base64_decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jACsAAAAASUVORK5CYII=');
+  $this->post('/admin/variants/'.$v->id.'/photo',['image'=>UploadedFile::fake()->createWithContent('test.png',$image),'alt'=>'Synthetic fixture','credit'=>'Test rights','source_url'=>'https://example.test/image','license_url'=>'https://example.test/license','approved'=>1])->assertRedirect()->assertSessionHasNoErrors();
+  $this->assertNotNull($v->fresh()->media_asset_id);$this->assertNull($other->fresh()->media_asset_id);$this->assertSame('draft',$v->fresh()->status);
+  $asset=$v->fresh()->media;Storage::disk('local')->assertExists($asset->path);$this->get('/media-rights')->assertOk()->assertSee('Test rights');$this->get('/ar/media-rights')->assertOk();
+ }
  public function test_certification_evidence_and_expiry():void{
   $this->actingAs($this->admin());$d=['type'=>'certificate','title'=>'Synthetic certificate','body'=>'Test only','status'=>'published','approved'=>1];
   $this->post('/admin/content',$d)->assertSessionHasErrors(['issuer','expires_at']);

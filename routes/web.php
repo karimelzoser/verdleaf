@@ -20,6 +20,7 @@ Route::get('/shortlist/{token}',[\App\Http\Controllers\Shortlists::class,'show']
 Route::post('/shortlist/{share}/revoke',[\App\Http\Controllers\Shortlists::class,'revoke'])->name('shortlist.revoke');
 Route::get('/compare',[BuyerDesk::class,'compare'])->name('compare');
 Route::get('/crop-calendar',[\App\Http\Controllers\CropCalendar::class,'index'])->name('calendar');
+Route::get('/media-rights',[\App\Http\Controllers\MediaLibrary::class,'rights'])->name('media.rights');
 Route::get('/media/{asset}',[\App\Http\Controllers\MediaLibrary::class,'show'])->name('media.show');
 Route::get('/enquire/{type}',[\App\Http\Controllers\GeneralEnquiries::class,'index'])->name('enquiry');
 Route::post('/enquire/{type}',[\App\Http\Controllers\GeneralEnquiries::class,'store'])->middleware('throttle:5,1')->name('enquiry.store');
@@ -71,6 +72,7 @@ Route::prefix('admin')->middleware(['auth',\App\Http\Middleware\StaffSession::cl
  Route::get('/products/{product}',[Admin::class,'edit'])->name('admin.product');
  Route::post('/products/{product}',[Admin::class,'save'])->name('admin.product.save');
  Route::post('/products/{product}/variants',[Admin::class,'variant'])->name('admin.variant');
+ Route::post('/variants/{variant}/photo',[\App\Http\Controllers\MediaLibrary::class,'formPhoto'])->name('admin.variant.photo');
  Route::post('/variants/{variant}',[Admin::class,'saveVariant'])->name('admin.variant.save');
  Route::post('/content',[Admin::class,'content'])->name('admin.content');
  Route::post('/crop-periods',[\App\Http\Controllers\CropCalendar::class,'save'])->name('admin.crop');
@@ -80,6 +82,7 @@ Route::prefix('admin')->middleware(['auth',\App\Http\Middleware\StaffSession::cl
 Route::prefix('ar')->name('ar.')->group(function(){
  Route::get('/',[\App\Http\Controllers\ArabicSite::class,'home'])->name('home');
  Route::get('/products',[\App\Http\Controllers\ArabicSite::class,'catalogue'])->name('products');
+ Route::get('/media-rights',[\App\Http\Controllers\MediaLibrary::class,'rights'])->name('media.rights');
  Route::get('/buyer-desk',[BuyerDesk::class,'index'])->name('desk');
  Route::post('/buyer-desk/items',[BuyerDesk::class,'add'])->name('desk.add');
  Route::post('/buyer-desk/update',[BuyerDesk::class,'update'])->name('desk.update');
