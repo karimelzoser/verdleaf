@@ -1,0 +1,28 @@
+name: V27 visual form photography review
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v27-form-review.py','.github/workflows/v27-form-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - run: pip install requests beautifulsoup4 pillow
+      - run: python scripts/v27-form-review.py
+      - run: node --check preview/catalogue.js
+      - name: Publish reviewed forms
+        working-directory: preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || git commit -m "V27 correct misclassified photos and add reviewed ingredient forms"
+          git push origin HEAD:gh-pages
