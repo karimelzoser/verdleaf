@@ -1,0 +1,28 @@
+name: V23 product form catalogue
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/v23-product-forms.py','.github/workflows/v23-product-forms.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: preview
+      - run: pip install beautifulsoup4
+      - run: python scripts/v23-product-forms.py
+      - run: node --check preview/site.js && node --check preview/catalogue.js
+      - name: Publish refreshed catalogue
+        working-directory: preview
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || git commit -m "V23 commercial form images and bilingual sourcing information"
+          git push origin HEAD:gh-pages
